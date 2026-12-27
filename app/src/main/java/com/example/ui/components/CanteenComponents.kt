@@ -251,7 +251,7 @@ fun AnimatedHeartButton(
 @Composable
 fun CampusQrPosterCard(
     modifier: Modifier = Modifier,
-    payload: String = "https://susmartcanteen.app/order?campus=SU",
+    payload: String = "https://your-canteen.example/order",
 ) {
     Card(
         modifier = modifier.fillMaxWidth(),
@@ -270,7 +270,7 @@ fun CampusQrPosterCard(
                 shape = RoundedCornerShape(999.dp),
             ) {
                 Text(
-                    text = "SWAMINARAYAN UNIVERSITY",
+                    text = "CAMPUS CANTEEN",
                     style = MaterialTheme.typography.labelSmall,
                     fontWeight = FontWeight.Bold,
                     color = ForestPrimary,
@@ -290,13 +290,13 @@ fun CampusQrPosterCard(
                 Box(modifier = Modifier.padding(10.dp)) {
                     QrCodeCardView(
                         payload = payload,
-                        contentDesc = "Swaminarayan University Smart Canteen Ordering QR Poster",
+                        contentDesc = "Campus canteen ordering QR poster",
                         size = 160.dp,
                     )
                 }
             }
             Text(
-                text = "SU SMART CANTEEN — POWERED BY DSCYBER",
+                text = "CANTEEN · SCAN TO ORDER",
                 style = MaterialTheme.typography.labelSmall,
                 color = SageAccent,
                 textAlign = TextAlign.Center,
@@ -390,7 +390,7 @@ fun BrandTopBar(
                 }
             }
             Text(
-                text = "Swaminarayan University × DSCYBER",
+                text = "Canteen ordering and operations",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

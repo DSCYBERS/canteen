@@ -32,7 +32,7 @@ object PdfReceiptHelper {
         runCatching {
             val file = generateOrderPdf(context, order)
             val message = buildString {
-                append("*SU Smart Canteen — Digital Receipt*\n")
+                append("*Canteen — Digital Receipt*\n")
                 append("Token: *${order.tokenCode}* (PIN: ${order.pickupPin})\n")
                 if (order.studentName.isNotBlank()) append("Customer: ${order.studentName}\n")
                 append("Pickup Slot: ${order.slotLabel}\n")
@@ -54,7 +54,7 @@ object PdfReceiptHelper {
             val file = generatePosInvoicePdf(context, invoice)
             val totalRupees = formatPaise(invoice.totalPaise)
             val message = buildString {
-                append("*SU Smart Canteen — POS Receipt*\n")
+                append("*Canteen — POS Receipt*\n")
                 append("Invoice: *${invoice.invoiceNo}*\n")
                 append("Customer: ${invoice.customerName} (${invoice.paymentMode})\n")
                 append("Items: ${invoice.summary}\n")
@@ -78,7 +78,7 @@ object PdfReceiptHelper {
         )
         return renderReceiptPdf(
             context = context,
-            fileName = "SmartCanteen-Receipt-${sanitizeFileToken(order.tokenCode)}.pdf",
+            fileName = "Canteen-Receipt-${sanitizeFileToken(order.tokenCode)}.pdf",
             subtitle = "Official Digital Order Receipt",
             rows = rows,
             itemsSummary = order.itemsSummary,
@@ -101,13 +101,13 @@ object PdfReceiptHelper {
         )
         return renderReceiptPdf(
             context = context,
-            fileName = "SmartCanteen-POS-${sanitizeFileToken(invoice.invoiceNo)}.pdf",
+            fileName = "Canteen-POS-${sanitizeFileToken(invoice.invoiceNo)}.pdf",
             subtitle = "Counter POS Tax Invoice",
             rows = rows,
             itemsSummary = invoice.summary,
             totalLabel = "Grand Total",
             totalValue = formatPaise(invoice.totalPaise),
-            footerNote = "Thank you for dining at Swaminarayan University Smart Canteen.",
+            footerNote = "Thank you for dining with us.",
         )
     }
 
@@ -144,8 +144,8 @@ object PdfReceiptHelper {
             color = Color.rgb(209, 250, 229)
             textSize = 10.5f
         }
-        canvas.drawText("SWAMINARAYAN UNIVERSITY", MARGIN, 34f, titlePaint)
-        canvas.drawText("Smart Canteen · $subtitle", MARGIN, 56f, subtitlePaint)
+        canvas.drawText("CANTEEN", MARGIN, 34f, titlePaint)
+        canvas.drawText("$subtitle", MARGIN, 56f, subtitlePaint)
 
         var y = 114f
         val labelPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
@@ -246,7 +246,7 @@ object PdfReceiptHelper {
             type = "application/pdf"
             putExtra(Intent.EXTRA_STREAM, uri)
             putExtra(Intent.EXTRA_TEXT, shareText)
-            putExtra(Intent.EXTRA_SUBJECT, "SU Smart Canteen PDF Receipt")
+            putExtra(Intent.EXTRA_SUBJECT, "Canteen PDF Receipt")
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             val normalizedDigits = normalizeIndianPhone(rawPhone)
             if (normalizedDigits != null) {

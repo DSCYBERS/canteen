@@ -647,7 +647,7 @@ fun OwnerAdminScreen(
                                 if (hasLiveUrl) {
                                     val share = Intent(Intent.ACTION_SEND).apply {
                                         type = "text/plain"
-                                        putExtra(Intent.EXTRA_TEXT, "Order food at Swaminarayan University Smart Canteen: $liveWebUrl")
+                                        putExtra(Intent.EXTRA_TEXT, "Order food at our canteen: $liveWebUrl")
                                     }
                                     context.startActivity(Intent.createChooser(share, "Share ordering website"))
                                 } else {
@@ -688,7 +688,7 @@ fun OwnerAdminScreen(
                             onClick = {
                                 if (hasLiveUrl) {
                                     val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                                    cm.setPrimaryClip(ClipData.newPlainText("Smart Canteen Website URL", liveWebUrl))
+                                    cm.setPrimaryClip(ClipData.newPlainText("Canteen Website URL", liveWebUrl))
                                     Toast.makeText(context, "Copied website link", Toast.LENGTH_SHORT).show()
                                 } else {
                                     Toast.makeText(context, "No deployed website URL configured yet.", Toast.LENGTH_SHORT).show()
@@ -950,7 +950,7 @@ fun OwnerAdminScreen(
                         onClick = {
                             val csv = WorkloadEngine.exportOrdersCsv(orders, includeCustomerContact = false)
                             val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                            cm.setPrimaryClip(ClipData.newPlainText("Smart Canteen Orders CSV", csv))
+                            cm.setPrimaryClip(ClipData.newPlainText("Canteen Orders CSV", csv))
                             Toast.makeText(context, "Copied anonymized CSV (${orders.size} rows)", Toast.LENGTH_SHORT).show()
                         },
                         modifier = Modifier.fillMaxWidth().height(48.dp),
@@ -1120,7 +1120,7 @@ fun OwnerAdminScreen(
                                         context = context,
                                         notificationId = 9001,
                                         type = OpsAlertType.PAYMENT_REVIEW_REQUIRED,
-                                        privateTitle = "Smart Canteen Admin — Alert Check",
+                                        privateTitle = "Canteen Admin — Alert Check",
                                         privateBody = "Private operational notification active. Student PII stays hidden when locked.",
                                     )
                                     Toast.makeText(

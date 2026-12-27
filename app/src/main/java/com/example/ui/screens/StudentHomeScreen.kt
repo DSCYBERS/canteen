@@ -232,7 +232,7 @@ fun StudentHomeScreen(
                             DishThumbnail(
                                 imageGroup = ImageGroup.SNACKS,
                                 category = "Burgers",
-                                contentDescription = "Smart Canteen studio dish showcase",
+                                contentDescription = "Canteen studio dish showcase",
                                 modifier = Modifier.fillMaxSize(),
                             )
                             Box(

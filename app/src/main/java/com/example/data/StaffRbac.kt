@@ -1,7 +1,7 @@
 package com.example.data
 
 /**
- * Eight authenticated individual staff roles for the Smart Canteen Android App.
+ * Eight authenticated individual staff roles for the Canteen Android App.
  * Students and customers NEVER require login.
  */
 enum class CanteenRole(

@@ -179,7 +179,7 @@ fun StudentOrdersScreen(
                             order = order,
                             onShowQr = { qrOrder = order },
                             onCopyTrackingLink = {
-                                val link = order.trackingLink.ifBlank { "https://smartcanteen.app/track/${order.tokenCode}" }
+                                val link = order.trackingLink
                                 val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
                                 cm.setPrimaryClip(ClipData.newPlainText("Tracking Link", link))
                                 Toast.makeText(context, "Tracking link copied", Toast.LENGTH_SHORT).show()

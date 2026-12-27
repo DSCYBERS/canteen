@@ -20,27 +20,27 @@ data class PrivateAlertPayload(
 
 enum class OpsAlertType(val publicTitle: String, val publicBody: String) {
     NEW_PAYMENT_EVIDENCE(
-        publicTitle = "Smart Canteen Admin",
+        publicTitle = "Canteen Admin",
         publicBody = "New payment evidence submitted for review.",
     ),
     ORDER_CONFIRMED(
-        publicTitle = "Smart Canteen Admin",
+        publicTitle = "Canteen Admin",
         publicBody = "A confirmed order entered the kitchen queue.",
     ),
     PREP_DEADLINE_UPCOMING(
-        publicTitle = "Smart Canteen Admin",
+        publicTitle = "Canteen Admin",
         publicBody = "Upcoming pickup break preparation alert.",
     ),
     ORDER_DELAYED(
-        publicTitle = "Smart Canteen Admin",
+        publicTitle = "Canteen Admin",
         publicBody = "A kitchen order needs attention.",
     ),
     PAYMENT_REVIEW_REQUIRED(
-        publicTitle = "Smart Canteen Admin",
+        publicTitle = "Canteen Admin",
         publicBody = "Payment reconciliation review required.",
     ),
     REFUND_REVIEW_REQUIRED(
-        publicTitle = "Smart Canteen Admin",
+        publicTitle = "Canteen Admin",
         publicBody = "Refund review action pending.",
     ),
 }

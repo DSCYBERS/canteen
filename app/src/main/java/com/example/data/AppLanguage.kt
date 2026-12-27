@@ -54,9 +54,9 @@ data class LocalizedCopy(
 
 fun copyFor(language: AppLanguage): LocalizedCopy = when (language) {
     AppLanguage.ENGLISH -> LocalizedCopy(
-        brandTagline = "smartcanteen.",
-        campusEyebrow = "SWAMINARAYAN UNIVERSITY",
-        cafeSubtitle = "– Sweet Heaven Cakes & Cafe",
+        brandTagline = "Canteen",
+        campusEyebrow = "CAMPUS DINING",
+        cafeSubtitle = "Fresh food · Made for your break",
         heroEyebrow = "YOUR CAMPUS. YOUR BREAK.",
         heroHeadline = "Good food.\nGreat breaks.",
         searchPlaceholder = "Find your favourite food",
@@ -72,7 +72,7 @@ fun copyFor(language: AppLanguage): LocalizedCopy = when (language) {
         tabSaved = "Saved",
         tabOrders = "Orders",
         tabProfile = "Profile",
-        studioTitle = "SMART CANTEEN FOOD STUDIO",
+        studioTitle = "CANTEEN FOOD STUDIO",
         modeAssembled = "Assembled",
         modeIngredients = "Ingredient view",
         chooseVariantTitle = "Choose your option",
@@ -95,9 +95,9 @@ fun copyFor(language: AppLanguage): LocalizedCopy = when (language) {
     )
 
     AppLanguage.GUJARATI -> LocalizedCopy(
-        brandTagline = "સ્માર્ટકેન્ટીન.",
-        campusEyebrow = "સ્વામિનારાયણ યુનિવર્સિટી",
-        cafeSubtitle = "– સ્વીટ હેવન કેક્સ & કાફે",
+        brandTagline = "Canteen",
+        campusEyebrow = "CAMPUS DINING",
+        cafeSubtitle = "Fresh food · Made for your break",
         heroEyebrow = "તમારું કેમ્પસ. તમારો બ્રેક.",
         heroHeadline = "સ્વાદિષ્ટ ભોજન.\nશાનદાર બ્રેક.",
         searchPlaceholder = "તમારું મનપસંદ ફૂડ શોધો",
@@ -113,7 +113,7 @@ fun copyFor(language: AppLanguage): LocalizedCopy = when (language) {
         tabSaved = "પસંદીદા",
         tabOrders = "ઓર્ડર",
         tabProfile = "પ્રોફાઈલ",
-        studioTitle = "સ્માર્ટ કેન્ટીન ફૂડ સ્ટુડિયો",
+        studioTitle = "CANTEEN FOOD STUDIO",
         modeAssembled = "તૈયાર રૂપ",
         modeIngredients = "સામગ્રી વ્યૂ",
         chooseVariantTitle = "તમારો વિકલ્પ પસંદ કરો",
@@ -136,9 +136,9 @@ fun copyFor(language: AppLanguage): LocalizedCopy = when (language) {
     )
 
     AppLanguage.HINDI -> LocalizedCopy(
-        brandTagline = "स्मार्टकैंटीन.",
-        campusEyebrow = "स्वामीनारायण यूनिवर्सिटी",
-        cafeSubtitle = "– स्वीट हेवन केक्स & कैफे",
+        brandTagline = "Canteen",
+        campusEyebrow = "CAMPUS DINING",
+        cafeSubtitle = "Fresh food · Made for your break",
         heroEyebrow = "आपका कैंपस. आपका ब्रेक.",
         heroHeadline = "स्वादिष्ट खाना.\nशानदार ब्रेक.",
         searchPlaceholder = "अपना पसंदीदा खाना खोजें",
@@ -154,7 +154,7 @@ fun copyFor(language: AppLanguage): LocalizedCopy = when (language) {
         tabSaved = "पसंदीदा",
         tabOrders = "ऑर्डर",
         tabProfile = "प्रोफ़ाइल",
-        studioTitle = "स्मार्ट कैंटीन फूड स्टूडियो",
+        studioTitle = "CANTEEN FOOD STUDIO",
         modeAssembled = "तैयार रूप",
         modeIngredients = "सामग्री व्यू",
         chooseVariantTitle = "अपना विकल्प चुनें",

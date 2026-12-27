@@ -22,7 +22,7 @@ data class SeedSlot(
 )
 
 /**
- * Exact Swaminarayan University Smart Canteen Master Menu:
+ * Starter menu catalog for a campus canteen installation:
  * 14 categories, 77 dishes, 84 priced items/variants, ₹10 to ₹160.
  * Opening hours: 08:00 AM – 05:00 PM · Unlimited pre-orders per pickup slot.
  */

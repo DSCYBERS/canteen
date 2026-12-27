@@ -172,7 +172,7 @@ fun StudentCartScreen(
     }
     val chosenSlot = activeSlots.find { it.id == selectedSlotId } ?: activeSlots.firstOrNull { it.bookable() }
     val upiLink = remember(settings, totalInr) {
-        "upi://pay?pa=${Uri.encode(settings.upiVpa)}&pn=${Uri.encode(settings.canteenName)}&am=$totalInr&cu=INR&tn=${Uri.encode("Smart Canteen Prepaid Order")}"
+        "upi://pay?pa=${Uri.encode(settings.upiVpa)}&pn=${Uri.encode(settings.canteenName)}&am=$totalInr&cu=INR&tn=${Uri.encode("Canteen Prepaid Order")}"
     }
 
     LazyColumn(

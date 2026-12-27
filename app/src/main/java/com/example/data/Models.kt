@@ -435,8 +435,8 @@ data class CanteenOrder(
 @IgnoreExtraProperties
 data class MerchantSettings(
     @DocumentId val id: String = "",
-    val canteenName: String = "Smart Canteen",
-    val upiVpa: String = "susmartcanteen@paytm",
+    val canteenName: String = "Canteen",
+    val upiVpa: String = "",
     val canteenOpen: Boolean = true,
     val announcement: String = "Order before your lecture ends. Unlimited advance pre-orders open.",
     val openingHours: String = "08:00 AM – 05:00 PM",

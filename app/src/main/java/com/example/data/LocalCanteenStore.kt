@@ -15,7 +15,7 @@ import java.util.UUID
 import kotlin.random.Random
 
 /**
- * Durable local-first persistence store for Smart Canteen enabling zero-login
+ * Durable local-first persistence store for the canteen app enabling zero-login
  * customer ordering (Student / Faculty & Staff / Visitor) and salted SHA-256
  * username/password Admin Portal authentication with rate limiting.
  */
@@ -384,7 +384,10 @@ class LocalCanteenStore(context: Context) {
         val tokenCode = "SC-${Random.nextInt(1000, 9999)}"
         val pickupPin = Random.nextInt(1000, 9999).toString()
         val trackingSecret = UUID.randomUUID().toString().replace("-", "").take(16)
-        val trackingLink = "https://smartcanteen.app/track/$tokenCode?key=$trackingSecret"
+        val trackingLink = CentralSyncConfig.DEFAULT_PUBLIC_WEBSITE_URL
+            .takeIf { it.isNotBlank() }
+            ?.let { "$it/track/$tokenCode?key=$trackingSecret" }
+            .orEmpty()
 
         val safePaymentState = if (report.overallState == PaymentState.SUSPICIOUS) {
             PaymentState.SUSPICIOUS.name
@@ -885,8 +888,8 @@ class LocalCanteenStore(context: Context) {
     ) {
         val next = MerchantSettings(
             id = "default",
-            canteenName = canteenName.trim().ifEmpty { "Smart Canteen" }.take(80),
-            upiVpa = upiVpa.trim().ifEmpty { "susmartcanteen@paytm" }.take(100),
+            canteenName = canteenName.trim().ifEmpty { "Canteen" }.take(80),
+            upiVpa = upiVpa.trim().take(100),
             canteenOpen = canteenOpen,
             announcement = announcement.trim().take(240),
             openingHours = openingHours.trim().ifEmpty { "08:00 AM – 05:00 PM" }.take(80),
@@ -985,8 +988,8 @@ class LocalCanteenStore(context: Context) {
             val o = JSONObject(raw)
             MerchantSettings(
                 id = "default",
-                canteenName = o.optString("canteenName", "Smart Canteen"),
-                upiVpa = o.optString("upiVpa", "susmartcanteen@paytm"),
+                canteenName = o.optString("canteenName", "Canteen"),
+                upiVpa = o.optString("upiVpa", ""),
                 canteenOpen = o.optBoolean("canteenOpen", true),
                 announcement = o.optString("announcement", "Order before your lecture ends. Unlimited advance pre-orders open."),
                 openingHours = o.optString("openingHours", "08:00 AM – 05:00 PM"),

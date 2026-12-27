@@ -144,7 +144,7 @@ fun CustomerIdentificationCard(
                 value = identity.email,
                 onValueChange = { onIdentityChange(identity.copy(email = it)) },
                 label = { Text(if (isStudent) "Email address *" else "Email address (Optional)") },
-                placeholder = { Text("name@university.edu") },
+                placeholder = { Text("name@example.edu") },
                 leadingIcon = { Icon(Icons.Rounded.Email, contentDescription = null, modifier = Modifier.size(18.dp)) },
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
                 singleLine = true,

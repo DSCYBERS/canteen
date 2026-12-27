@@ -76,7 +76,7 @@ import com.example.ui.theme.StatusConfirmed
 import kotlinx.coroutines.delay
 
 /**
- * Full-screen Smart Canteen Food Studio:
+ * Full-screen Canteen Food Studio:
  * - 450ms smooth expansion entrance
  * - Studio Photo ↔ Interactive Build view switcher
  * - Assembled (600ms) ↔ Ingredient view (650ms) explosion toggle

@@ -88,7 +88,7 @@ fun StudentProfileScreen(
                     }
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = draftIdentity.fullName.ifBlank { "Welcome to Smart Canteen" },
+                            text = draftIdentity.fullName.ifBlank { "Welcome to Canteen" },
                             style = MaterialTheme.typography.titleLarge,
                             color = MaterialTheme.colorScheme.onSecondary,
                         )

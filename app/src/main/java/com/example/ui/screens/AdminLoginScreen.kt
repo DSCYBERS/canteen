@@ -128,7 +128,7 @@ fun AdminLoginScreen(
                         }
                     }
                     Text(
-                        text = "Smart Canteen",
+                        text = "Canteen",
                         style = MaterialTheme.typography.displaySmall,
                         color = Color.White,
                     )

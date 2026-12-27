@@ -145,7 +145,7 @@ fun StudentMenuScreen(
                     DishThumbnail(
                         imageGroup = ImageGroup.HERO,
                         category = if (selectedCategory == "All") "Sandwiches" else selectedCategory,
-                        contentDescription = "Smart Canteen featured dishes",
+                        contentDescription = "Canteen featured dishes",
                         modifier = Modifier.fillMaxSize(),
                     )
                     Box(

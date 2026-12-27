@@ -320,7 +320,7 @@ fun OwnerPosScreen(
 
     receiptToShow?.let { inv ->
         val receiptText = buildString {
-            appendLine("SU SMART CANTEEN (DRAFT RECEIPT)")
+            appendLine("CANTEEN (DRAFT RECEIPT)")
             appendLine("Invoice: ${inv.invoiceNo}")
             appendLine("Customer: ${inv.customerName} (${inv.paymentMode})")
             appendLine("Items: ${inv.summary}")
@@ -656,7 +656,7 @@ fun OwnerReportsScreen(
                         type = "text/csv"
                         putExtra(Intent.EXTRA_TEXT, csv)
                     }
-                    context.startActivity(Intent.createChooser(share, "Export Smart Canteen Report CSV"))
+                    context.startActivity(Intent.createChooser(share, "Export Canteen Report CSV"))
                 },
                 modifier = Modifier.fillMaxWidth().height(48.dp),
             ) {

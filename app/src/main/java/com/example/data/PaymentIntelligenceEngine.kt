@@ -314,7 +314,6 @@ class PaymentIntelligenceEngine {
         val recipientMatches = aiUsed && recipientLower.isNotBlank() && (
             recipientLower.contains(vpaPrefix) ||
                 recipientLower.contains(merchantToken) ||
-                recipientLower.contains("swaminarayan") ||
                 recipientLower.contains("canteen")
             )
         val statusLooksSuccess = aiStatus.contains("SUCCESS") ||

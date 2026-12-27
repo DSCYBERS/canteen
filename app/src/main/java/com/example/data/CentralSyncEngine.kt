@@ -95,11 +95,11 @@ object CentralSyncConfig {
 
     val DEFAULT_API_BASE_URL: String
         get() = runCatching { BuildConfig.CANTEEN_API_BASE_URL }.getOrNull()
-            ?.takeIf { it.isNotBlank() } ?: "https://dscybercanteen.vercel.app"
+            ?.takeIf { it.isNotBlank() }.orEmpty()
 
     val DEFAULT_PUBLIC_WEBSITE_URL: String
         get() = runCatching { BuildConfig.CANTEEN_PUBLIC_WEBSITE_URL }.getOrNull()
-            ?.takeIf { it.isNotBlank() } ?: "https://dscybercanteen.vercel.app"
+            ?.takeIf { it.isNotBlank() }.orEmpty()
 
     val DEFAULT_STAFF_SYNC_KEY: String
         get() = runCatching { BuildConfig.CANTEEN_STAFF_SYNC_KEY }.getOrNull()?.trim().orEmpty()

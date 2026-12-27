@@ -350,7 +350,7 @@ fun OwnerInstitutionAnalyticsScreen(
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Icon(Icons.Rounded.School, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
-                        Text("Swaminarayan University Canteen Performance", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                        Text("Canteen Performance", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
                     }
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     Text("Verified UPI Revenue: ₹$verifiedRevenue", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, color = okColor)

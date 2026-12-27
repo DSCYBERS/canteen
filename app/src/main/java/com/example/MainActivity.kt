@@ -315,7 +315,7 @@ private fun SmartCanteenApp() {
                     horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally,
                 ) {
                     BrandTopBar(
-                        title = "Smart Canteen · ${activeRole.displayLabel}",
+                        title = "Canteen · ${activeRole.displayLabel}",
                         canteenOpen = settings.canteenOpen,
                         appMode = AppMode.OWNER,
                         isAdminLoggedIn = true,
