@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_08",
+  "dishName": "Aloo Matar Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 97,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/aloo-matar-grill-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/aloo-matar-grill-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/aloo-matar-grill-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/aloo-matar-grill-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/aloo-matar-grill-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/aloo-matar-grill-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/aloo-matar-grill-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/aloo-matar-grill-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/aloo-matar-grill-sandwich/license.json"
+  }
+}

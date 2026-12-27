@@ -1,0 +1,17 @@
+{
+  "dishId": "vd_02",
+  "dishName": "Dabeli",
+  "category": "Vadapav & Dabeli",
+  "priceInr": 35,
+  "description": "Sweet-spicy Kutchi potato mash with roasted peanuts, pomegranate & crunchy sev.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Soft Ladi Pav Base",
+    "Garlic & Mint Chutneys",
+    "Hot Vada / Masala Filling",
+    "Pav Crown"
+  ]
+}

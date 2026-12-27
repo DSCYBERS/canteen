@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_01",
+  "dishName": "Bread Butter",
+  "category": "Sandwiches",
+  "priceInr": 35,
+  "description": "Soft fresh white bread generously layered with creamy salted butter.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_10",
+  "dishName": "Aloo Matar Veg Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 70,
+  "description": "Crispy layered grill combining aloo matar masala with crisp veggies.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

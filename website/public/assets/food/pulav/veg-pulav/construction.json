@@ -1,0 +1,19 @@
+{
+  "dishId": "pl_01",
+  "dishName": "Veg Pulav",
+  "category": "Pulav",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "rice_and_ingredients",
+  "layers": [
+    {
+      "id": "rice",
+      "label": "Fragrant Basmati Rice",
+      "offsetY": 16
+    },
+    {
+      "id": "garnish",
+      "label": "Spiced Veggies & Paneer",
+      "offsetY": -16
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_01",
+  "dishName": "Bombay Bhel",
+  "category": "Chaat",
+  "priceInr": 60,
+  "description": "Crisp puffed rice tossed with sev, raw mango, peanuts & classic chutneys.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

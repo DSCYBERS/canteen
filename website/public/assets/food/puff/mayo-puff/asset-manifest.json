@@ -1,0 +1,21 @@
+{
+  "dishId": "pf_05",
+  "dishName": "Mayo Puff",
+  "category": "Puff",
+  "priceInr": 55,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 80,
+  "assets": {
+    "heroWebp": "/assets/food/puff/mayo-puff/hero.webp",
+    "heroAvif": "/assets/food/puff/mayo-puff/hero.avif",
+    "mobileWebp": "/assets/food/puff/mayo-puff/mobile.webp",
+    "thumbnailWebp": "/assets/food/puff/mayo-puff/thumbnail.webp",
+    "fallbackWebp": "/assets/food/puff/mayo-puff/fallback.webp",
+    "transparentPng": "/assets/food/puff/mayo-puff/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/puff/mayo-puff/construction.json",
+    "recipeJson": "/assets/food/puff/mayo-puff/recipe.json",
+    "licenseJson": "/assets/food/puff/mayo-puff/license.json"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_12",
+  "dishName": "Club Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 100,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 92,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/club-grill-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/club-grill-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/club-grill-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/club-grill-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/club-grill-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/club-grill-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/club-grill-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/club-grill-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/club-grill-sandwich/license.json"
+  }
+}

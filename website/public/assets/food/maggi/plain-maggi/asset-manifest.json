@@ -1,0 +1,21 @@
+{
+  "dishId": "mg_01",
+  "dishName": "Plain Maggi",
+  "category": "Maggi",
+  "priceInr": 50,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 82,
+  "assets": {
+    "heroWebp": "/assets/food/maggi/plain-maggi/hero.webp",
+    "heroAvif": "/assets/food/maggi/plain-maggi/hero.avif",
+    "mobileWebp": "/assets/food/maggi/plain-maggi/mobile.webp",
+    "thumbnailWebp": "/assets/food/maggi/plain-maggi/thumbnail.webp",
+    "fallbackWebp": "/assets/food/maggi/plain-maggi/fallback.webp",
+    "transparentPng": "/assets/food/maggi/plain-maggi/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/maggi/plain-maggi/construction.json",
+    "recipeJson": "/assets/food/maggi/plain-maggi/recipe.json",
+    "licenseJson": "/assets/food/maggi/plain-maggi/license.json"
+  }
+}

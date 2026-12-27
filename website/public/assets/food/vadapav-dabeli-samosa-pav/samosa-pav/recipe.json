@@ -1,0 +1,17 @@
+{
+  "dishId": "vd_03",
+  "dishName": "Samosa Pav",
+  "category": "Vadapav & Dabeli",
+  "priceInr": 40,
+  "description": "Crispy Punjabi samosa tucked into toasted pav with tangy green chutney.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Soft Ladi Pav Base",
+    "Garlic & Mint Chutneys",
+    "Hot Vada / Masala Filling",
+    "Pav Crown"
+  ]
+}

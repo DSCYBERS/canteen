@@ -1,0 +1,15 @@
+{
+  "dishId": "pr_05",
+  "dishName": "Cheese Paneer Paratha",
+  "category": "Paratha",
+  "priceInr": 150,
+  "description": "Indulgent grilled paratha packed with seasoned paneer & rich cheese.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Griddled Whole-Wheat Paratha",
+    "Butter, Curd & Pickle"
+  ]
+}

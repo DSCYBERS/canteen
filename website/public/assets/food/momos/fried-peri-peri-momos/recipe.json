@@ -1,0 +1,15 @@
+{
+  "dishId": "mm_02",
+  "dishName": "Fried Peri Peri Momos",
+  "category": "Momos",
+  "priceInr": 100,
+  "description": "Crispy fried veg momos tossed hot in smoky peri-peri seasoning.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crispy Veg Dumplings",
+    "Fiery Red Garlic Dip"
+  ]
+}

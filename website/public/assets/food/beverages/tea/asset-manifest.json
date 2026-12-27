@@ -1,0 +1,21 @@
+{
+  "dishId": "bv_01",
+  "dishName": "Tea",
+  "category": "Beverages",
+  "priceInr": 10,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 85,
+  "assets": {
+    "heroWebp": "/assets/food/beverages/tea/hero.webp",
+    "heroAvif": "/assets/food/beverages/tea/hero.avif",
+    "mobileWebp": "/assets/food/beverages/tea/mobile.webp",
+    "thumbnailWebp": "/assets/food/beverages/tea/thumbnail.webp",
+    "fallbackWebp": "/assets/food/beverages/tea/fallback.webp",
+    "transparentPng": "/assets/food/beverages/tea/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/beverages/tea/construction.json",
+    "recipeJson": "/assets/food/beverages/tea/recipe.json",
+    "licenseJson": "/assets/food/beverages/tea/license.json"
+  }
+}

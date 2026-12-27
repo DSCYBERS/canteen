@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_17",
+  "dishName": "Cheese Club Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 130,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 98,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/cheese-club-grill-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/cheese-club-grill-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/cheese-club-grill-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/cheese-club-grill-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/cheese-club-grill-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/cheese-club-grill-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/cheese-club-grill-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/cheese-club-grill-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/cheese-club-grill-sandwich/license.json"
+  }
+}

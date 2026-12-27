@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_01",
+  "dishName": "Bread Butter",
+  "category": "Sandwiches",
+  "priceInr": 35,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 97,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/bread-butter/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/bread-butter/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/bread-butter/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/bread-butter/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/bread-butter/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/bread-butter/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/bread-butter/construction.json",
+    "recipeJson": "/assets/food/sandwiches/bread-butter/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/bread-butter/license.json"
+  }
+}

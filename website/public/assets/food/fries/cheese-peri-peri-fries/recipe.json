@@ -1,0 +1,15 @@
+{
+  "dishId": "ff_04",
+  "dishName": "Cheese Peri Peri Fries",
+  "category": "French Fries",
+  "priceInr": 130,
+  "description": "Fiery peri-peri seasoned fries loaded with rich warm cheese sauce.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crispy Golden Batons",
+    "Spice & Sauce Drizzle"
+  ]
+}

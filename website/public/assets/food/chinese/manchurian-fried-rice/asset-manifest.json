@@ -1,0 +1,21 @@
+{
+  "dishId": "cn_06",
+  "dishName": "Manchurian Fried Rice",
+  "category": "Chinese",
+  "priceInr": 130,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 97,
+  "assets": {
+    "heroWebp": "/assets/food/chinese/manchurian-fried-rice/hero.webp",
+    "heroAvif": "/assets/food/chinese/manchurian-fried-rice/hero.avif",
+    "mobileWebp": "/assets/food/chinese/manchurian-fried-rice/mobile.webp",
+    "thumbnailWebp": "/assets/food/chinese/manchurian-fried-rice/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chinese/manchurian-fried-rice/fallback.webp",
+    "transparentPng": "/assets/food/chinese/manchurian-fried-rice/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chinese/manchurian-fried-rice/construction.json",
+    "recipeJson": "/assets/food/chinese/manchurian-fried-rice/recipe.json",
+    "licenseJson": "/assets/food/chinese/manchurian-fried-rice/license.json"
+  }
+}

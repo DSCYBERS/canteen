@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_03",
+  "dishName": "Dahi Puri",
+  "category": "Chaat",
+  "priceInr": 60,
+  "description": "6 crisp puris crowned with chilled sweetened curd, sev & pomegranate.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

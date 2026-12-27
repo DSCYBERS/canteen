@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_10",
+  "dishName": "Aloo Matar Veg Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 70,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 92,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/aloo-matar-veg-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/aloo-matar-veg-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/aloo-matar-veg-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/aloo-matar-veg-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/aloo-matar-veg-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/aloo-matar-veg-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/aloo-matar-veg-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/aloo-matar-veg-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/aloo-matar-veg-sandwich/license.json"
+  }
+}

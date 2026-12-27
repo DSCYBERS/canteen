@@ -1,0 +1,24 @@
+{
+  "dishId": "pf_06",
+  "dishName": "Cheese Mayo Puff",
+  "category": "Puff",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "pastry_layers_and_filling",
+  "layers": [
+    {
+      "id": "base_pastry",
+      "label": "Flaky Baked Base",
+      "offsetY": 20
+    },
+    {
+      "id": "filling",
+      "label": "Spiced Masala Filling",
+      "offsetY": 0
+    },
+    {
+      "id": "crown",
+      "label": "Golden Puff Crust",
+      "offsetY": -24
+    }
+  ]
+}

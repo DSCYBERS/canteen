@@ -1,0 +1,15 @@
+{
+  "dishId": "pl_01",
+  "dishName": "Veg Pulav",
+  "category": "Pulav",
+  "priceInr": 90,
+  "description": "Fragrant spiced basmati rice cooked with garden vegetables & butter.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Fragrant Basmati Rice",
+    "Spiced Veggies & Paneer"
+  ]
+}

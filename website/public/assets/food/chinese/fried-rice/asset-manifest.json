@@ -1,0 +1,21 @@
+{
+  "dishId": "cn_03",
+  "dishName": "Fried Rice",
+  "category": "Chinese",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/chinese/fried-rice/hero.webp",
+    "heroAvif": "/assets/food/chinese/fried-rice/hero.avif",
+    "mobileWebp": "/assets/food/chinese/fried-rice/mobile.webp",
+    "thumbnailWebp": "/assets/food/chinese/fried-rice/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chinese/fried-rice/fallback.webp",
+    "transparentPng": "/assets/food/chinese/fried-rice/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chinese/fried-rice/construction.json",
+    "recipeJson": "/assets/food/chinese/fried-rice/recipe.json",
+    "licenseJson": "/assets/food/chinese/fried-rice/license.json"
+  }
+}

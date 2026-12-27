@@ -1,0 +1,19 @@
+{
+  "dishId": "ff_03",
+  "dishName": "Cheese French Fries",
+  "category": "French Fries",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "fries_and_seasoning",
+  "layers": [
+    {
+      "id": "fries",
+      "label": "Crispy Golden Batons",
+      "offsetY": 16
+    },
+    {
+      "id": "seasoning",
+      "label": "Spice & Sauce Drizzle",
+      "offsetY": -20
+    }
+  ]
+}

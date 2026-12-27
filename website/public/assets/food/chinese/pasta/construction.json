@@ -1,0 +1,19 @@
+{
+  "dishId": "cn_05",
+  "dishName": "Pasta",
+  "category": "Chinese",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "wok_mixing_presentation",
+  "layers": [
+    {
+      "id": "base",
+      "label": "Wok-Tossed Base",
+      "offsetY": 16
+    },
+    {
+      "id": "glaze",
+      "label": "Ginger-Garlic Soy Glaze",
+      "offsetY": -16
+    }
+  ]
+}

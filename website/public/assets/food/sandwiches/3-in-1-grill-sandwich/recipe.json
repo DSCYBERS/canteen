@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_16",
+  "dishName": "3-in-1 Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 130,
+  "description": "Triple-layer signature filling with chutney, masala aloo & veggies.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

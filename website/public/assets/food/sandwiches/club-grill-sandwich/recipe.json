@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_12",
+  "dishName": "Club Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 100,
+  "description": "Triple-decker crisp club sandwich packed with spiced veggies & chutneys.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

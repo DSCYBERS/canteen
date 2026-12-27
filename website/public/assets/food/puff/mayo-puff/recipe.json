@@ -1,0 +1,16 @@
+{
+  "dishId": "pf_05",
+  "dishName": "Mayo Puff",
+  "category": "Puff",
+  "priceInr": 55,
+  "description": "Warm spicy puff layered with creamy eggless garlic mayonnaise.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Flaky Baked Base",
+    "Spiced Masala Filling",
+    "Golden Puff Crust"
+  ]
+}

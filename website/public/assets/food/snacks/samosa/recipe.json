@@ -1,0 +1,15 @@
+{
+  "dishId": "bs_01",
+  "dishName": "Samosa",
+  "category": "Breakfast & Snacks",
+  "priceInr": 30,
+  "description": "Hot flaky golden triangle stuffed with spiced peas & potato (per piece).",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Freshly Prepared Snack",
+    "Tamarind & Mint Accompaniment"
+  ]
+}

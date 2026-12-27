@@ -1,0 +1,21 @@
+{
+  "dishId": "ff_04",
+  "dishName": "Cheese Peri Peri Fries",
+  "category": "French Fries",
+  "priceInr": 130,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 97,
+  "assets": {
+    "heroWebp": "/assets/food/fries/cheese-peri-peri-fries/hero.webp",
+    "heroAvif": "/assets/food/fries/cheese-peri-peri-fries/hero.avif",
+    "mobileWebp": "/assets/food/fries/cheese-peri-peri-fries/mobile.webp",
+    "thumbnailWebp": "/assets/food/fries/cheese-peri-peri-fries/thumbnail.webp",
+    "fallbackWebp": "/assets/food/fries/cheese-peri-peri-fries/fallback.webp",
+    "transparentPng": "/assets/food/fries/cheese-peri-peri-fries/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/fries/cheese-peri-peri-fries/construction.json",
+    "recipeJson": "/assets/food/fries/cheese-peri-peri-fries/recipe.json",
+    "licenseJson": "/assets/food/fries/cheese-peri-peri-fries/license.json"
+  }
+}

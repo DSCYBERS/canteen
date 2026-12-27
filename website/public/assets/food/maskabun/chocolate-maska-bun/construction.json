@@ -1,0 +1,24 @@
+{
+  "dishId": "mb_03",
+  "dishName": "Chocolate Maska Bun",
+  "category": "Maska Bun",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "bun_separation_and_spread",
+  "layers": [
+    {
+      "id": "bottom_bun",
+      "label": "Warm Bakery Bun Base",
+      "offsetY": 24
+    },
+    {
+      "id": "spread",
+      "label": "Whipped Butter / Spread",
+      "offsetY": 0
+    },
+    {
+      "id": "top_bun",
+      "label": "Toasted Bun Crown",
+      "offsetY": -26
+    }
+  ]
+}

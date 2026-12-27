@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_02",
+  "dishName": "Jam Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 35,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/jam-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/jam-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/jam-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/jam-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/jam-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/jam-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/jam-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/jam-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/jam-sandwich/license.json"
+  }
+}

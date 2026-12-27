@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_03",
+  "dishName": "Chutney Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 40,
+  "description": "Zesty campus green mint-coriander chutney smeared over buttered bread.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

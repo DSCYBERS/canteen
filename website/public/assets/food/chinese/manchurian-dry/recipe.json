@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_01",
+  "dishName": "Manchurian Dry",
+  "category": "Chinese",
+  "priceInr": 100,
+  "description": "Crispy veg balls tossed in smoky ginger-garlic soy glaze & spring onions.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

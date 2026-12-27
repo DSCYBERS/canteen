@@ -1,0 +1,19 @@
+{
+  "dishId": "pr_04",
+  "dishName": "Cheese Aloo Paratha",
+  "category": "Paratha",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "filling_layered_paratha",
+  "layers": [
+    {
+      "id": "flatbread",
+      "label": "Griddled Whole-Wheat Paratha",
+      "offsetY": 18
+    },
+    {
+      "id": "accompaniment",
+      "label": "Butter, Curd & Pickle",
+      "offsetY": -18
+    }
+  ]
+}

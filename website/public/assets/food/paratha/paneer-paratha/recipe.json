@@ -1,0 +1,15 @@
+{
+  "dishId": "pr_03",
+  "dishName": "Paneer Paratha",
+  "category": "Paratha",
+  "priceInr": 110,
+  "description": "Soft griddled paratha filled with herb-seasoned crumbled paneer.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Griddled Whole-Wheat Paratha",
+    "Butter, Curd & Pickle"
+  ]
+}

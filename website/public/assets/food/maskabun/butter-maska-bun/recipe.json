@@ -1,0 +1,16 @@
+{
+  "dishId": "mb_01",
+  "dishName": "Butter Maska Bun",
+  "category": "Maska Bun",
+  "priceInr": 35,
+  "description": "Soft warm bakery bun sliced and slathered with whipped salted butter.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Warm Bakery Bun Base",
+    "Whipped Butter / Spread",
+    "Toasted Bun Crown"
+  ]
+}

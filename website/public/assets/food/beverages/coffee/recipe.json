@@ -1,0 +1,16 @@
+{
+  "dishId": "bv_02",
+  "dishName": "Coffee",
+  "category": "Beverages",
+  "priceInr": 20,
+  "description": "Rich frothy hot campus coffee blended creamy and aromatic.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Warm Cup & Base",
+    "Fresh Brew Pour",
+    "Froth & Rising Steam"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_08",
+  "dishName": "Paneer Chilli Dry",
+  "category": "Chinese",
+  "priceInr": 150,
+  "description": "Soft cottage cheese cubes stir-fried with peppers, soy & green chilies.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

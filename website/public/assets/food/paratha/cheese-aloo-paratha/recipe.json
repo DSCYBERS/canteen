@@ -1,0 +1,15 @@
+{
+  "dishId": "pr_04",
+  "dishName": "Cheese Aloo Paratha",
+  "category": "Paratha",
+  "priceInr": 130,
+  "description": "Best-of-both spiced potato and melted cheese stuffed paratha.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Griddled Whole-Wheat Paratha",
+    "Butter, Curd & Pickle"
+  ]
+}

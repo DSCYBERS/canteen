@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_11",
+  "dishName": "Kachori Chaat",
+  "category": "Chaat",
+  "priceInr": 50,
+  "description": "Flaky crushed kachori layered with tangy tamarind chutney, curd & masala.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

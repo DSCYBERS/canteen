@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_06",
+  "dishName": "Jam Toast",
+  "category": "Sandwiches",
+  "priceInr": 40,
+  "description": "Warm crunchy buttered toast glazed with sweet mixed-fruit jam.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

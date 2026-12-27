@@ -1,0 +1,24 @@
+{
+  "dishId": "ch_03",
+  "dishName": "Dahi Puri",
+  "category": "Chaat",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "fillings_chutneys_toppings",
+  "layers": [
+    {
+      "id": "base",
+      "label": "Crisp Puri / Bhel Base",
+      "offsetY": 20
+    },
+    {
+      "id": "chutneys",
+      "label": "Curd, Tamarind & Mint Chutneys",
+      "offsetY": 0
+    },
+    {
+      "id": "sev",
+      "label": "Crunchy Sev & Garnish",
+      "offsetY": -24
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "pf_03",
+  "dishName": "Masala Sev Puff",
+  "category": "Puff",
+  "priceInr": 35,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 94,
+  "assets": {
+    "heroWebp": "/assets/food/puff/masala-sev-puff/hero.webp",
+    "heroAvif": "/assets/food/puff/masala-sev-puff/hero.avif",
+    "mobileWebp": "/assets/food/puff/masala-sev-puff/mobile.webp",
+    "thumbnailWebp": "/assets/food/puff/masala-sev-puff/thumbnail.webp",
+    "fallbackWebp": "/assets/food/puff/masala-sev-puff/fallback.webp",
+    "transparentPng": "/assets/food/puff/masala-sev-puff/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/puff/masala-sev-puff/construction.json",
+    "recipeJson": "/assets/food/puff/masala-sev-puff/recipe.json",
+    "licenseJson": "/assets/food/puff/masala-sev-puff/license.json"
+  }
+}

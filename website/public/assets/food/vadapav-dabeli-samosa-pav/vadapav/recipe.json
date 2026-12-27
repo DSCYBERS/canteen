@@ -1,0 +1,17 @@
+{
+  "dishId": "vd_01",
+  "dishName": "Vadapav",
+  "category": "Vadapav & Dabeli",
+  "priceInr": 35,
+  "description": "Spiced golden batata vada served hot in soft pav with garlic & mint chutneys.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Soft Ladi Pav Base",
+    "Garlic & Mint Chutneys",
+    "Hot Vada / Masala Filling",
+    "Pav Crown"
+  ]
+}

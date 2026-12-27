@@ -1,0 +1,21 @@
+{
+  "dishId": "vd_01",
+  "dishName": "Vadapav",
+  "category": "Vadapav & Dabeli",
+  "priceInr": 35,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 79,
+  "assets": {
+    "heroWebp": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/hero.webp",
+    "heroAvif": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/hero.avif",
+    "mobileWebp": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/mobile.webp",
+    "thumbnailWebp": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/thumbnail.webp",
+    "fallbackWebp": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/fallback.webp",
+    "transparentPng": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/construction.json",
+    "recipeJson": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/recipe.json",
+    "licenseJson": "/assets/food/vadapav-dabeli-samosa-pav/vadapav/license.json"
+  }
+}

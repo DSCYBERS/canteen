@@ -1,0 +1,19 @@
+{
+  "dishId": "bs_01",
+  "dishName": "Samosa",
+  "category": "Breakfast & Snacks",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "filling_and_finished_snack",
+  "layers": [
+    {
+      "id": "snack",
+      "label": "Freshly Prepared Snack",
+      "offsetY": 12
+    },
+    {
+      "id": "chutney",
+      "label": "Tamarind & Mint Accompaniment",
+      "offsetY": -16
+    }
+  ]
+}

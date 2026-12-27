@@ -1,0 +1,16 @@
+{
+  "dishId": "mg_04",
+  "dishName": "Double Masala Maggi",
+  "category": "Maggi",
+  "priceInr": 60,
+  "description": "Extra punchy Maggi simmered with double signature spice seasoning.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Steaming Masala Noodles",
+    "Signature Spice & Toppings",
+    "Bowl Presentation"
+  ]
+}

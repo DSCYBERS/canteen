@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_04",
+  "dishName": "Veg Hakka Noodles",
+  "category": "Chinese",
+  "priceInr": 90,
+  "description": "Classic street-style wok-tossed noodles with crisp julienne vegetables.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

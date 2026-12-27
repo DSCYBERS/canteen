@@ -1,0 +1,29 @@
+{
+  "dishId": "bg_03",
+  "dishName": "Cheese Aloo Tikki Burger",
+  "category": "Burgers",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "vertical_ingredient_assembly",
+  "layers": [
+    {
+      "id": "bottom_bun",
+      "label": "Toasted Sesame Bun Base",
+      "offsetY": 36
+    },
+    {
+      "id": "patty",
+      "label": "Crispy Spiced Aloo Tikki",
+      "offsetY": 12
+    },
+    {
+      "id": "toppings",
+      "label": "Creamy Mayo & Fresh Crunch",
+      "offsetY": -12
+    },
+    {
+      "id": "top_bun",
+      "label": "Toasted Sesame Crown",
+      "offsetY": -36
+    }
+  ]
+}

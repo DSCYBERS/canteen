@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_15",
+  "dishName": "Cheese Chilli Toast Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 110,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/cheese-chilli-toast-sandwich/license.json"
+  }
+}

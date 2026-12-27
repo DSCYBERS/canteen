@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_08",
+  "dishName": "Cheese Bombay Bhel",
+  "category": "Chaat",
+  "priceInr": 90,
+  "description": "Signature Bombay bhel upgraded with freshly grated melted cheese.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_02",
+  "dishName": "Manchurian Gravy",
+  "category": "Chinese",
+  "priceInr": 110,
+  "description": "Golden veg manchurian simmered in rich aromatic Indo-Chinese gravy.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

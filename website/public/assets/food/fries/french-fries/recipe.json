@@ -1,0 +1,15 @@
+{
+  "dishId": "ff_01",
+  "dishName": "French Fries",
+  "category": "French Fries",
+  "priceInr": 90,
+  "description": "Crispy golden potato batons lightly tossed in flaky sea salt.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crispy Golden Batons",
+    "Spice & Sauce Drizzle"
+  ]
+}

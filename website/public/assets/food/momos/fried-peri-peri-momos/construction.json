@@ -1,0 +1,19 @@
+{
+  "dishId": "mm_02",
+  "dishName": "Fried Peri Peri Momos",
+  "category": "Momos",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "dumpling_filling_presentation",
+  "layers": [
+    {
+      "id": "dumplings",
+      "label": "Crispy Veg Dumplings",
+      "offsetY": 14
+    },
+    {
+      "id": "chutney",
+      "label": "Fiery Red Garlic Dip",
+      "offsetY": -18
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_03",
+  "dishName": "Dahi Puri",
+  "category": "Chaat",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 88,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/dahi-puri/hero.webp",
+    "heroAvif": "/assets/food/chaat/dahi-puri/hero.avif",
+    "mobileWebp": "/assets/food/chaat/dahi-puri/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/dahi-puri/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/dahi-puri/fallback.webp",
+    "transparentPng": "/assets/food/chaat/dahi-puri/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/dahi-puri/construction.json",
+    "recipeJson": "/assets/food/chaat/dahi-puri/recipe.json",
+    "licenseJson": "/assets/food/chaat/dahi-puri/license.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_05",
+  "dishName": "Chutney Puri",
+  "category": "Chaat",
+  "priceInr": 60,
+  "description": "Crispy bite-size puris drizzled with signature green garlic & tamarind chutneys.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

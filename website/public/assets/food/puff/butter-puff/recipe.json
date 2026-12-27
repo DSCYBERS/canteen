@@ -1,0 +1,16 @@
+{
+  "dishId": "pf_02",
+  "dishName": "Butter Puff",
+  "category": "Puff",
+  "priceInr": 30,
+  "description": "Warm masala puff finished with rich melted butter inside and out.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Flaky Baked Base",
+    "Spiced Masala Filling",
+    "Golden Puff Crust"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_04",
+  "dishName": "Sev Puri",
+  "category": "Chaat",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/sev-puri/hero.webp",
+    "heroAvif": "/assets/food/chaat/sev-puri/hero.avif",
+    "mobileWebp": "/assets/food/chaat/sev-puri/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/sev-puri/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/sev-puri/fallback.webp",
+    "transparentPng": "/assets/food/chaat/sev-puri/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/sev-puri/construction.json",
+    "recipeJson": "/assets/food/chaat/sev-puri/recipe.json",
+    "licenseJson": "/assets/food/chaat/sev-puri/license.json"
+  }
+}

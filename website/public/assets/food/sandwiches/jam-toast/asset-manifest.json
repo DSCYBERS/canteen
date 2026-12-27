@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_06",
+  "dishName": "Jam Toast",
+  "category": "Sandwiches",
+  "priceInr": 40,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 97,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/jam-toast/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/jam-toast/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/jam-toast/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/jam-toast/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/jam-toast/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/jam-toast/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/jam-toast/construction.json",
+    "recipeJson": "/assets/food/sandwiches/jam-toast/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/jam-toast/license.json"
+  }
+}

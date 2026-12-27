@@ -1,0 +1,21 @@
+{
+  "dishId": "bg_01",
+  "dishName": "Aloo Tikki Burger",
+  "category": "Burgers",
+  "priceInr": 80,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/burger/aloo-tikki-burger/hero.webp",
+    "heroAvif": "/assets/food/burger/aloo-tikki-burger/hero.avif",
+    "mobileWebp": "/assets/food/burger/aloo-tikki-burger/mobile.webp",
+    "thumbnailWebp": "/assets/food/burger/aloo-tikki-burger/thumbnail.webp",
+    "fallbackWebp": "/assets/food/burger/aloo-tikki-burger/fallback.webp",
+    "transparentPng": "/assets/food/burger/aloo-tikki-burger/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/burger/aloo-tikki-burger/construction.json",
+    "recipeJson": "/assets/food/burger/aloo-tikki-burger/recipe.json",
+    "licenseJson": "/assets/food/burger/aloo-tikki-burger/license.json"
+  }
+}

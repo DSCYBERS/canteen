@@ -1,0 +1,21 @@
+{
+  "dishId": "pr_03",
+  "dishName": "Paneer Paratha",
+  "category": "Paratha",
+  "priceInr": 110,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 92,
+  "assets": {
+    "heroWebp": "/assets/food/paratha/paneer-paratha/hero.webp",
+    "heroAvif": "/assets/food/paratha/paneer-paratha/hero.avif",
+    "mobileWebp": "/assets/food/paratha/paneer-paratha/mobile.webp",
+    "thumbnailWebp": "/assets/food/paratha/paneer-paratha/thumbnail.webp",
+    "fallbackWebp": "/assets/food/paratha/paneer-paratha/fallback.webp",
+    "transparentPng": "/assets/food/paratha/paneer-paratha/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/paratha/paneer-paratha/construction.json",
+    "recipeJson": "/assets/food/paratha/paneer-paratha/recipe.json",
+    "licenseJson": "/assets/food/paratha/paneer-paratha/license.json"
+  }
+}

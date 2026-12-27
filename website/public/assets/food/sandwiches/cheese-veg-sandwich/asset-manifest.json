@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_14",
+  "dishName": "Cheese Veg Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 100,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 94,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/cheese-veg-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/cheese-veg-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/cheese-veg-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/cheese-veg-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/cheese-veg-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/cheese-veg-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/cheese-veg-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/cheese-veg-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/cheese-veg-sandwich/license.json"
+  }
+}

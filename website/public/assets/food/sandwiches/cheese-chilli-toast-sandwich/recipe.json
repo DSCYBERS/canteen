@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_15",
+  "dishName": "Cheese Chilli Toast Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 110,
+  "description": "Spicy green chili, capsicum & bubbling melted cheese pressed golden.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

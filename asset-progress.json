@@ -1,0 +1,544 @@
+{
+  "updatedAt": "2026-12-25T20:26:12.956688+00:00",
+  "dishes": {
+    "bg_01": {
+      "dishId": "bg_01",
+      "dishName": "Aloo Tikki Burger",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:28:47.016534+00:00"
+    },
+    "vd_01": {
+      "dishId": "vd_01",
+      "dishName": "Vadapav",
+      "status": "PROCESSED",
+      "qualityScore": 79,
+      "updatedAt": "2026-12-25T20:28:48.369515+00:00"
+    },
+    "vd_02": {
+      "dishId": "vd_02",
+      "dishName": "Dabeli",
+      "status": "PROCESSED",
+      "qualityScore": 82,
+      "updatedAt": "2026-12-25T20:28:49.092851+00:00"
+    },
+    "vd_03": {
+      "dishId": "vd_03",
+      "dishName": "Samosa Pav",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:28:50.667847+00:00"
+    },
+    "ch_01": {
+      "dishId": "ch_01",
+      "dishName": "Bombay Bhel",
+      "status": "PROCESSED",
+      "qualityScore": 79,
+      "updatedAt": "2026-12-25T20:28:51.832294+00:00"
+    },
+    "ch_02": {
+      "dishId": "ch_02",
+      "dishName": "Papdi Chaat",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:20:10.447284+00:00"
+    },
+    "ch_03": {
+      "dishId": "ch_03",
+      "dishName": "Dahi Puri",
+      "status": "APPROVED",
+      "qualityScore": 88,
+      "updatedAt": "2026-12-25T20:28:52.990636+00:00"
+    },
+    "ch_04": {
+      "dishId": "ch_04",
+      "dishName": "Sev Puri",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:28:54.376260+00:00"
+    },
+    "ch_05": {
+      "dishId": "ch_05",
+      "dishName": "Chutney Puri",
+      "status": "APPROVED",
+      "qualityScore": 88,
+      "updatedAt": "2026-12-25T20:28:55.476686+00:00"
+    },
+    "ch_06": {
+      "dishId": "ch_06",
+      "dishName": "Basket Chaat",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:28:56.715542+00:00"
+    },
+    "ch_07": {
+      "dishId": "ch_07",
+      "dishName": "Cheese Basket Chaat",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:20:32.456811+00:00"
+    },
+    "ch_08": {
+      "dishId": "ch_08",
+      "dishName": "Cheese Bombay Bhel",
+      "status": "PROCESSED",
+      "qualityScore": 82,
+      "updatedAt": "2026-12-25T20:28:58.754408+00:00"
+    },
+    "ch_09": {
+      "dishId": "ch_09",
+      "dishName": "Cheese Papdi Chaat",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:20:45.312827+00:00"
+    },
+    "ch_10": {
+      "dishId": "ch_10",
+      "dishName": "Samosa Chaat",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:29:00.329264+00:00"
+    },
+    "ch_11": {
+      "dishId": "ch_11",
+      "dishName": "Kachori Chaat",
+      "status": "APPROVED",
+      "qualityScore": 85,
+      "updatedAt": "2026-12-25T20:29:01.590678+00:00"
+    },
+    "cn_01": {
+      "dishId": "cn_01",
+      "dishName": "Manchurian Dry",
+      "status": "APPROVED",
+      "qualityScore": 86,
+      "updatedAt": "2026-12-25T20:29:03.388858+00:00"
+    },
+    "cn_02": {
+      "dishId": "cn_02",
+      "dishName": "Manchurian Gravy",
+      "status": "APPROVED",
+      "qualityScore": 95,
+      "updatedAt": "2026-12-25T20:29:05.517750+00:00"
+    },
+    "cn_03": {
+      "dishId": "cn_03",
+      "dishName": "Fried Rice",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:29:08.412617+00:00"
+    },
+    "cn_04": {
+      "dishId": "cn_04",
+      "dishName": "Veg Hakka Noodles",
+      "status": "APPROVED",
+      "qualityScore": 89,
+      "updatedAt": "2026-12-25T20:29:12.554633+00:00"
+    },
+    "cn_05": {
+      "dishId": "cn_05",
+      "dishName": "Pasta",
+      "status": "APPROVED",
+      "qualityScore": 85,
+      "updatedAt": "2026-12-25T20:29:15.622532+00:00"
+    },
+    "cn_06": {
+      "dishId": "cn_06",
+      "dishName": "Manchurian Fried Rice",
+      "status": "APPROVED",
+      "qualityScore": 97,
+      "updatedAt": "2026-12-25T20:29:17.524188+00:00"
+    },
+    "cn_07": {
+      "dishId": "cn_07",
+      "dishName": "Manchurian Noodles",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:21:32.553004+00:00"
+    },
+    "cn_08": {
+      "dishId": "cn_08",
+      "dishName": "Paneer Chilli Dry",
+      "status": "PROCESSED",
+      "qualityScore": 77,
+      "updatedAt": "2026-12-25T20:29:20.987053+00:00"
+    },
+    "bg_02": {
+      "dishId": "bg_02",
+      "dishName": "Veg Aloo Tikki Burger",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:21:45.780694+00:00"
+    },
+    "bg_03": {
+      "dishId": "bg_03",
+      "dishName": "Cheese Aloo Tikki Burger",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:29:23.954506+00:00"
+    },
+    "bg_04": {
+      "dishId": "bg_04",
+      "dishName": "Cheese Veg Aloo Tikki Burger",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:21:55.412945+00:00"
+    },
+    "bs_01": {
+      "dishId": "bs_01",
+      "dishName": "Samosa",
+      "status": "PROCESSED",
+      "qualityScore": 80,
+      "updatedAt": "2026-12-25T20:29:27.898618+00:00"
+    },
+    "bs_02": {
+      "dishId": "bs_02",
+      "dishName": "Kachori",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:22:07.691910+00:00"
+    },
+    "bs_03": {
+      "dishId": "bs_03",
+      "dishName": "Poha",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:22:16.116785+00:00"
+    },
+    "pl_01": {
+      "dishId": "pl_01",
+      "dishName": "Veg Pulav",
+      "status": "APPROVED",
+      "qualityScore": 88,
+      "updatedAt": "2026-12-25T20:29:30.266698+00:00"
+    },
+    "pl_02": {
+      "dishId": "pl_02",
+      "dishName": "Veg Paneer Pulav",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:22:31.067305+00:00"
+    },
+    "pr_01": {
+      "dishId": "pr_01",
+      "dishName": "Aloo Paratha",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:22:39.713034+00:00"
+    },
+    "pr_02": {
+      "dishId": "pr_02",
+      "dishName": "Cheese Paratha",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:29:33.179809+00:00"
+    },
+    "pr_03": {
+      "dishId": "pr_03",
+      "dishName": "Paneer Paratha",
+      "status": "APPROVED",
+      "qualityScore": 92,
+      "updatedAt": "2026-12-25T20:29:36.579737+00:00"
+    },
+    "pr_04": {
+      "dishId": "pr_04",
+      "dishName": "Cheese Aloo Paratha",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:29:38.478186+00:00"
+    },
+    "pr_05": {
+      "dishId": "pr_05",
+      "dishName": "Cheese Paneer Paratha",
+      "status": "APPROVED",
+      "qualityScore": 92,
+      "updatedAt": "2026-12-25T20:29:41.420528+00:00"
+    },
+    "bv_01": {
+      "dishId": "bv_01",
+      "dishName": "Tea",
+      "status": "APPROVED",
+      "qualityScore": 85,
+      "updatedAt": "2026-12-25T20:29:43.888426+00:00"
+    },
+    "bv_02": {
+      "dishId": "bv_02",
+      "dishName": "Coffee",
+      "status": "PROCESSED",
+      "qualityScore": 82,
+      "updatedAt": "2026-12-25T20:29:46.939422+00:00"
+    },
+    "mb_01": {
+      "dishId": "mb_01",
+      "dishName": "Butter Maska Bun",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:29:50.647856+00:00"
+    },
+    "mb_02": {
+      "dishId": "mb_02",
+      "dishName": "Jam Maska Bun",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:23:12.253128+00:00"
+    },
+    "mb_03": {
+      "dishId": "mb_03",
+      "dishName": "Chocolate Maska Bun",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:29:56.569276+00:00"
+    },
+    "mg_01": {
+      "dishId": "mg_01",
+      "dishName": "Plain Maggi",
+      "status": "PROCESSED",
+      "qualityScore": 82,
+      "updatedAt": "2026-12-25T20:29:58.238311+00:00"
+    },
+    "mg_02": {
+      "dishId": "mg_02",
+      "dishName": "Butter Maggi",
+      "status": "PROCESSED",
+      "qualityScore": 83,
+      "updatedAt": "2026-12-25T20:30:01.132192+00:00"
+    },
+    "mg_03": {
+      "dishId": "mg_03",
+      "dishName": "Veg Maggi",
+      "status": "APPROVED",
+      "qualityScore": 92,
+      "updatedAt": "2026-12-25T20:30:05.567793+00:00"
+    },
+    "mg_04": {
+      "dishId": "mg_04",
+      "dishName": "Double Masala Maggi",
+      "status": "APPROVED",
+      "qualityScore": 92,
+      "updatedAt": "2026-12-25T20:30:09.752761+00:00"
+    },
+    "mg_05": {
+      "dishId": "mg_05",
+      "dishName": "Cheese Maggi",
+      "status": "PROCESSED",
+      "qualityScore": 70,
+      "updatedAt": "2026-12-25T20:30:11.863309+00:00"
+    },
+    "mg_06": {
+      "dishId": "mg_06",
+      "dishName": "Veg Cheese Maggi",
+      "status": "PROCESSED",
+      "qualityScore": 79,
+      "updatedAt": "2026-12-25T20:30:15.092165+00:00"
+    },
+    "pf_01": {
+      "dishId": "pf_01",
+      "dishName": "Regular Puff",
+      "status": "PROCESSED",
+      "qualityScore": 77,
+      "updatedAt": "2026-12-25T20:30:16.454487+00:00"
+    },
+    "pf_02": {
+      "dishId": "pf_02",
+      "dishName": "Butter Puff",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:30:18.279935+00:00"
+    },
+    "pf_03": {
+      "dishId": "pf_03",
+      "dishName": "Masala Sev Puff",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:30:19.607943+00:00"
+    },
+    "pf_04": {
+      "dishId": "pf_04",
+      "dishName": "Cheese Puff",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:24:08.098260+00:00"
+    },
+    "pf_05": {
+      "dishId": "pf_05",
+      "dishName": "Mayo Puff",
+      "status": "PROCESSED",
+      "qualityScore": 80,
+      "updatedAt": "2026-12-25T20:30:21.106834+00:00"
+    },
+    "pf_06": {
+      "dishId": "pf_06",
+      "dishName": "Cheese Mayo Puff",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:30:22.232969+00:00"
+    },
+    "ff_01": {
+      "dishId": "ff_01",
+      "dishName": "French Fries",
+      "status": "PROCESSED",
+      "qualityScore": 76,
+      "updatedAt": "2026-12-25T20:30:23.419825+00:00"
+    },
+    "ff_02": {
+      "dishId": "ff_02",
+      "dishName": "Peri Peri French Fries",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:24:32.954189+00:00"
+    },
+    "ff_03": {
+      "dishId": "ff_03",
+      "dishName": "Cheese French Fries",
+      "status": "APPROVED",
+      "qualityScore": 97,
+      "updatedAt": "2026-12-25T20:30:28.593311+00:00"
+    },
+    "ff_04": {
+      "dishId": "ff_04",
+      "dishName": "Cheese Peri Peri Fries",
+      "status": "APPROVED",
+      "qualityScore": 97,
+      "updatedAt": "2026-12-25T20:30:31.332613+00:00"
+    },
+    "mm_01": {
+      "dishId": "mm_01",
+      "dishName": "Fried Momos",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:24:45.287815+00:00"
+    },
+    "mm_02": {
+      "dishId": "mm_02",
+      "dishName": "Fried Peri Peri Momos",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:30:34.198016+00:00"
+    },
+    "sw_01": {
+      "dishId": "sw_01",
+      "dishName": "Bread Butter",
+      "status": "APPROVED",
+      "qualityScore": 97,
+      "updatedAt": "2026-12-25T20:30:36.539373+00:00"
+    },
+    "sw_02": {
+      "dishId": "sw_02",
+      "dishName": "Jam Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:30:39.476881+00:00"
+    },
+    "sw_03": {
+      "dishId": "sw_03",
+      "dishName": "Chutney Sandwich",
+      "status": "PROCESSED",
+      "qualityScore": 79,
+      "updatedAt": "2026-12-25T20:30:41.113914+00:00"
+    },
+    "sw_04": {
+      "dishId": "sw_04",
+      "dishName": "Sing Sev Sandwich",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:25:07.045274+00:00"
+    },
+    "sw_05": {
+      "dishId": "sw_05",
+      "dishName": "Butter Toast",
+      "status": "PROCESSED",
+      "qualityScore": 79,
+      "updatedAt": "2026-12-25T20:30:47.133019+00:00"
+    },
+    "sw_06": {
+      "dishId": "sw_06",
+      "dishName": "Jam Toast",
+      "status": "APPROVED",
+      "qualityScore": 97,
+      "updatedAt": "2026-12-25T20:30:50.884819+00:00"
+    },
+    "sw_07": {
+      "dishId": "sw_07",
+      "dishName": "Chocolate Sandwich",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:25:24.303292+00:00"
+    },
+    "sw_08": {
+      "dishId": "sw_08",
+      "dishName": "Aloo Matar Grill Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 97,
+      "updatedAt": "2026-12-25T20:30:55.983031+00:00"
+    },
+    "sw_09": {
+      "dishId": "sw_09",
+      "dishName": "Veg Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 86,
+      "updatedAt": "2026-12-25T20:30:58.241306+00:00"
+    },
+    "sw_10": {
+      "dishId": "sw_10",
+      "dishName": "Aloo Matar Veg Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 92,
+      "updatedAt": "2026-12-25T20:31:00.448267+00:00"
+    },
+    "sw_11": {
+      "dishId": "sw_11",
+      "dishName": "Cheese Grill Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 95,
+      "updatedAt": "2026-12-25T20:31:02.894551+00:00"
+    },
+    "sw_12": {
+      "dishId": "sw_12",
+      "dishName": "Club Grill Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 92,
+      "updatedAt": "2026-12-25T20:31:05.082498+00:00"
+    },
+    "sw_13": {
+      "dishId": "sw_13",
+      "dishName": "Cheese Aloo Matar Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 98,
+      "updatedAt": "2026-12-25T20:31:08.870651+00:00"
+    },
+    "sw_14": {
+      "dishId": "sw_14",
+      "dishName": "Cheese Veg Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 94,
+      "updatedAt": "2026-12-25T20:31:10.523407+00:00"
+    },
+    "sw_15": {
+      "dishId": "sw_15",
+      "dishName": "Cheese Chilli Toast Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:31:14.322606+00:00"
+    },
+    "sw_16": {
+      "dishId": "sw_16",
+      "dishName": "3-in-1 Grill Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 91,
+      "updatedAt": "2026-12-25T20:31:18.065751+00:00"
+    },
+    "sw_17": {
+      "dishId": "sw_17",
+      "dishName": "Cheese Club Grill Sandwich",
+      "status": "APPROVED",
+      "qualityScore": 98,
+      "updatedAt": "2026-12-25T20:31:20.213012+00:00"
+    },
+    "sw_18": {
+      "dishId": "sw_18",
+      "dishName": "Cheese 3-in-1 Sandwich",
+      "status": "BLOCKED",
+      "qualityScore": 0,
+      "updatedAt": "2026-12-25T20:26:12.952139+00:00"
+    }
+  }
+}

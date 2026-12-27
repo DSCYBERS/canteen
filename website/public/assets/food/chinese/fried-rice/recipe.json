@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_03",
+  "dishName": "Fried Rice",
+  "category": "Chinese",
+  "priceInr": 90,
+  "description": "Wok-tossed basmati rice with crunchy cabbage, carrot, capsicum & soy.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "pl_01",
+  "dishName": "Veg Pulav",
+  "category": "Pulav",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 88,
+  "assets": {
+    "heroWebp": "/assets/food/pulav/veg-pulav/hero.webp",
+    "heroAvif": "/assets/food/pulav/veg-pulav/hero.avif",
+    "mobileWebp": "/assets/food/pulav/veg-pulav/mobile.webp",
+    "thumbnailWebp": "/assets/food/pulav/veg-pulav/thumbnail.webp",
+    "fallbackWebp": "/assets/food/pulav/veg-pulav/fallback.webp",
+    "transparentPng": "/assets/food/pulav/veg-pulav/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/pulav/veg-pulav/construction.json",
+    "recipeJson": "/assets/food/pulav/veg-pulav/recipe.json",
+    "licenseJson": "/assets/food/pulav/veg-pulav/license.json"
+  }
+}

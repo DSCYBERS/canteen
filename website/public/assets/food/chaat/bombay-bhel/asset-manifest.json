@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_01",
+  "dishName": "Bombay Bhel",
+  "category": "Chaat",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 79,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/bombay-bhel/hero.webp",
+    "heroAvif": "/assets/food/chaat/bombay-bhel/hero.avif",
+    "mobileWebp": "/assets/food/chaat/bombay-bhel/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/bombay-bhel/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/bombay-bhel/fallback.webp",
+    "transparentPng": "/assets/food/chaat/bombay-bhel/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/bombay-bhel/construction.json",
+    "recipeJson": "/assets/food/chaat/bombay-bhel/recipe.json",
+    "licenseJson": "/assets/food/chaat/bombay-bhel/license.json"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_11",
+  "dishName": "Cheese Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 80,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 95,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/cheese-grill-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/cheese-grill-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/cheese-grill-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/cheese-grill-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/cheese-grill-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/cheese-grill-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/cheese-grill-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/cheese-grill-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/cheese-grill-sandwich/license.json"
+  }
+}

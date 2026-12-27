@@ -1,0 +1,17 @@
+{
+  "dishId": "bg_01",
+  "dishName": "Aloo Tikki Burger",
+  "category": "Burgers",
+  "priceInr": 80,
+  "description": "Crisp spiced potato tikki with creamy mayo inside a toasted sesame bun.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Toasted Sesame Bun Base",
+    "Crispy Spiced Aloo Tikki",
+    "Creamy Mayo & Fresh Crunch",
+    "Toasted Sesame Crown"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dishId": "bg_03",
+  "dishName": "Cheese Aloo Tikki Burger",
+  "category": "Burgers",
+  "priceInr": 110,
+  "description": "Crispy potato patty topped with a warm melted cheese slice & mayo.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Toasted Sesame Bun Base",
+    "Crispy Spiced Aloo Tikki",
+    "Creamy Mayo & Fresh Crunch",
+    "Toasted Sesame Crown"
+  ]
+}

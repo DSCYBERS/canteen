@@ -1,0 +1,16 @@
+{
+  "dishId": "bv_01",
+  "dishName": "Tea",
+  "category": "Beverages",
+  "priceInr": 10,
+  "description": "Hot campus masala chai brewed fresh with ginger, cardamom & milk.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Warm Cup & Base",
+    "Fresh Brew Pour",
+    "Froth & Rising Steam"
+  ]
+}

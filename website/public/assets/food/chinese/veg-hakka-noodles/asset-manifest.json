@@ -1,0 +1,21 @@
+{
+  "dishId": "cn_04",
+  "dishName": "Veg Hakka Noodles",
+  "category": "Chinese",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 89,
+  "assets": {
+    "heroWebp": "/assets/food/chinese/veg-hakka-noodles/hero.webp",
+    "heroAvif": "/assets/food/chinese/veg-hakka-noodles/hero.avif",
+    "mobileWebp": "/assets/food/chinese/veg-hakka-noodles/mobile.webp",
+    "thumbnailWebp": "/assets/food/chinese/veg-hakka-noodles/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chinese/veg-hakka-noodles/fallback.webp",
+    "transparentPng": "/assets/food/chinese/veg-hakka-noodles/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chinese/veg-hakka-noodles/construction.json",
+    "recipeJson": "/assets/food/chinese/veg-hakka-noodles/recipe.json",
+    "licenseJson": "/assets/food/chinese/veg-hakka-noodles/license.json"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dishId": "ff_03",
+  "dishName": "Cheese French Fries",
+  "category": "French Fries",
+  "priceInr": 120,
+  "description": "Warm crispy fries drizzled generously with silky melted cheese sauce.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crispy Golden Batons",
+    "Spice & Sauce Drizzle"
+  ]
+}

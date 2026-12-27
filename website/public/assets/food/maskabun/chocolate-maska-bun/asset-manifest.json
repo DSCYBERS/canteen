@@ -1,0 +1,21 @@
+{
+  "dishId": "mb_03",
+  "dishName": "Chocolate Maska Bun",
+  "category": "Maska Bun",
+  "priceInr": 50,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/maskabun/chocolate-maska-bun/hero.webp",
+    "heroAvif": "/assets/food/maskabun/chocolate-maska-bun/hero.avif",
+    "mobileWebp": "/assets/food/maskabun/chocolate-maska-bun/mobile.webp",
+    "thumbnailWebp": "/assets/food/maskabun/chocolate-maska-bun/thumbnail.webp",
+    "fallbackWebp": "/assets/food/maskabun/chocolate-maska-bun/fallback.webp",
+    "transparentPng": "/assets/food/maskabun/chocolate-maska-bun/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/maskabun/chocolate-maska-bun/construction.json",
+    "recipeJson": "/assets/food/maskabun/chocolate-maska-bun/recipe.json",
+    "licenseJson": "/assets/food/maskabun/chocolate-maska-bun/license.json"
+  }
+}

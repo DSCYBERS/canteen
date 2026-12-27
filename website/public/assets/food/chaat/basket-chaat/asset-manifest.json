@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_06",
+  "dishName": "Basket Chaat",
+  "category": "Chaat",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/basket-chaat/hero.webp",
+    "heroAvif": "/assets/food/chaat/basket-chaat/hero.avif",
+    "mobileWebp": "/assets/food/chaat/basket-chaat/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/basket-chaat/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/basket-chaat/fallback.webp",
+    "transparentPng": "/assets/food/chaat/basket-chaat/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/basket-chaat/construction.json",
+    "recipeJson": "/assets/food/chaat/basket-chaat/recipe.json",
+    "licenseJson": "/assets/food/chaat/basket-chaat/license.json"
+  }
+}

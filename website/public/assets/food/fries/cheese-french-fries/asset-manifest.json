@@ -1,0 +1,21 @@
+{
+  "dishId": "ff_03",
+  "dishName": "Cheese French Fries",
+  "category": "French Fries",
+  "priceInr": 120,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 97,
+  "assets": {
+    "heroWebp": "/assets/food/fries/cheese-french-fries/hero.webp",
+    "heroAvif": "/assets/food/fries/cheese-french-fries/hero.avif",
+    "mobileWebp": "/assets/food/fries/cheese-french-fries/mobile.webp",
+    "thumbnailWebp": "/assets/food/fries/cheese-french-fries/thumbnail.webp",
+    "fallbackWebp": "/assets/food/fries/cheese-french-fries/fallback.webp",
+    "transparentPng": "/assets/food/fries/cheese-french-fries/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/fries/cheese-french-fries/construction.json",
+    "recipeJson": "/assets/food/fries/cheese-french-fries/recipe.json",
+    "licenseJson": "/assets/food/fries/cheese-french-fries/license.json"
+  }
+}

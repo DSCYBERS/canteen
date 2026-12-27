@@ -1,0 +1,16 @@
+{
+  "dishId": "pf_03",
+  "dishName": "Masala Sev Puff",
+  "category": "Puff",
+  "priceInr": 35,
+  "description": "Flaky puff split open with tangy chutney, spicy masala & crunchy sev.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Flaky Baked Base",
+    "Spiced Masala Filling",
+    "Golden Puff Crust"
+  ]
+}

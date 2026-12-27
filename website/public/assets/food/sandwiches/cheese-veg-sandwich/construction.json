@@ -1,0 +1,24 @@
+{
+  "dishId": "sw_14",
+  "dishName": "Cheese Veg Sandwich",
+  "category": "Sandwiches",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "bread_spread_fillings_cheese",
+  "layers": [
+    {
+      "id": "bottom_bread",
+      "label": "Buttered Bread Base",
+      "offsetY": 28
+    },
+    {
+      "id": "filling",
+      "label": "Fresh Veggies / Masala Filling",
+      "offsetY": 0
+    },
+    {
+      "id": "top_bread",
+      "label": "Grilled / Toasted Top",
+      "offsetY": -28
+    }
+  ]
+}

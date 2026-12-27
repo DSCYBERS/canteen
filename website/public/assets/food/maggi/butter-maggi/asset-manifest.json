@@ -1,0 +1,21 @@
+{
+  "dishId": "mg_02",
+  "dishName": "Butter Maggi",
+  "category": "Maggi",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 83,
+  "assets": {
+    "heroWebp": "/assets/food/maggi/butter-maggi/hero.webp",
+    "heroAvif": "/assets/food/maggi/butter-maggi/hero.avif",
+    "mobileWebp": "/assets/food/maggi/butter-maggi/mobile.webp",
+    "thumbnailWebp": "/assets/food/maggi/butter-maggi/thumbnail.webp",
+    "fallbackWebp": "/assets/food/maggi/butter-maggi/fallback.webp",
+    "transparentPng": "/assets/food/maggi/butter-maggi/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/maggi/butter-maggi/construction.json",
+    "recipeJson": "/assets/food/maggi/butter-maggi/recipe.json",
+    "licenseJson": "/assets/food/maggi/butter-maggi/license.json"
+  }
+}

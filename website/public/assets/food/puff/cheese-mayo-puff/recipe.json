@@ -1,0 +1,16 @@
+{
+  "dishId": "pf_06",
+  "dishName": "Cheese Mayo Puff",
+  "category": "Puff",
+  "priceInr": 70,
+  "description": "Ultimate loaded puff combining creamy mayo and melted cheese.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Flaky Baked Base",
+    "Spiced Masala Filling",
+    "Golden Puff Crust"
+  ]
+}

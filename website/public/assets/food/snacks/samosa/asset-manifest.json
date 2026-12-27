@@ -1,0 +1,21 @@
+{
+  "dishId": "bs_01",
+  "dishName": "Samosa",
+  "category": "Breakfast & Snacks",
+  "priceInr": 30,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 80,
+  "assets": {
+    "heroWebp": "/assets/food/snacks/samosa/hero.webp",
+    "heroAvif": "/assets/food/snacks/samosa/hero.avif",
+    "mobileWebp": "/assets/food/snacks/samosa/mobile.webp",
+    "thumbnailWebp": "/assets/food/snacks/samosa/thumbnail.webp",
+    "fallbackWebp": "/assets/food/snacks/samosa/fallback.webp",
+    "transparentPng": "/assets/food/snacks/samosa/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/snacks/samosa/construction.json",
+    "recipeJson": "/assets/food/snacks/samosa/recipe.json",
+    "licenseJson": "/assets/food/snacks/samosa/license.json"
+  }
+}

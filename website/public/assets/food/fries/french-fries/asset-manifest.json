@@ -1,0 +1,21 @@
+{
+  "dishId": "ff_01",
+  "dishName": "French Fries",
+  "category": "French Fries",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 76,
+  "assets": {
+    "heroWebp": "/assets/food/fries/french-fries/hero.webp",
+    "heroAvif": "/assets/food/fries/french-fries/hero.avif",
+    "mobileWebp": "/assets/food/fries/french-fries/mobile.webp",
+    "thumbnailWebp": "/assets/food/fries/french-fries/thumbnail.webp",
+    "fallbackWebp": "/assets/food/fries/french-fries/fallback.webp",
+    "transparentPng": "/assets/food/fries/french-fries/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/fries/french-fries/construction.json",
+    "recipeJson": "/assets/food/fries/french-fries/recipe.json",
+    "licenseJson": "/assets/food/fries/french-fries/license.json"
+  }
+}

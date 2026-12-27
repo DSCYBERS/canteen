@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_10",
+  "dishName": "Samosa Chaat",
+  "category": "Chaat",
+  "priceInr": 50,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 94,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/samosa-chaat/hero.webp",
+    "heroAvif": "/assets/food/chaat/samosa-chaat/hero.avif",
+    "mobileWebp": "/assets/food/chaat/samosa-chaat/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/samosa-chaat/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/samosa-chaat/fallback.webp",
+    "transparentPng": "/assets/food/chaat/samosa-chaat/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/samosa-chaat/construction.json",
+    "recipeJson": "/assets/food/chaat/samosa-chaat/recipe.json",
+    "licenseJson": "/assets/food/chaat/samosa-chaat/license.json"
+  }
+}

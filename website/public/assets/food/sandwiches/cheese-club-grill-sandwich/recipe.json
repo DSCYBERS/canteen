@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_17",
+  "dishName": "Cheese Club Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 130,
+  "description": "Loaded triple-decker club grill stacked with melted cheese layers.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

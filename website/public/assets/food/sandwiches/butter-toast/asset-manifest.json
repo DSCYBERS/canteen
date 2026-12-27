@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_05",
+  "dishName": "Butter Toast",
+  "category": "Sandwiches",
+  "priceInr": 40,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 79,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/butter-toast/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/butter-toast/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/butter-toast/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/butter-toast/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/butter-toast/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/butter-toast/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/butter-toast/construction.json",
+    "recipeJson": "/assets/food/sandwiches/butter-toast/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/butter-toast/license.json"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_03",
+  "dishName": "Chutney Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 40,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 79,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/chutney-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/chutney-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/chutney-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/chutney-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/chutney-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/chutney-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/chutney-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/chutney-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/chutney-sandwich/license.json"
+  }
+}

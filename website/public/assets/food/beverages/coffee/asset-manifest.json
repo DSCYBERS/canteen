@@ -1,0 +1,21 @@
+{
+  "dishId": "bv_02",
+  "dishName": "Coffee",
+  "category": "Beverages",
+  "priceInr": 20,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 82,
+  "assets": {
+    "heroWebp": "/assets/food/beverages/coffee/hero.webp",
+    "heroAvif": "/assets/food/beverages/coffee/hero.avif",
+    "mobileWebp": "/assets/food/beverages/coffee/mobile.webp",
+    "thumbnailWebp": "/assets/food/beverages/coffee/thumbnail.webp",
+    "fallbackWebp": "/assets/food/beverages/coffee/fallback.webp",
+    "transparentPng": "/assets/food/beverages/coffee/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/beverages/coffee/construction.json",
+    "recipeJson": "/assets/food/beverages/coffee/recipe.json",
+    "licenseJson": "/assets/food/beverages/coffee/license.json"
+  }
+}

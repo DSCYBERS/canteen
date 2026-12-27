@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_13",
+  "dishName": "Cheese Aloo Matar Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 90,
+  "description": "Grilled aloo matar sandwich loaded with warm melted cheese.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

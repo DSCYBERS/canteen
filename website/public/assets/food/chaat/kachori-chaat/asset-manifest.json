@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_11",
+  "dishName": "Kachori Chaat",
+  "category": "Chaat",
+  "priceInr": 50,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 85,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/kachori-chaat/hero.webp",
+    "heroAvif": "/assets/food/chaat/kachori-chaat/hero.avif",
+    "mobileWebp": "/assets/food/chaat/kachori-chaat/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/kachori-chaat/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/kachori-chaat/fallback.webp",
+    "transparentPng": "/assets/food/chaat/kachori-chaat/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/kachori-chaat/construction.json",
+    "recipeJson": "/assets/food/chaat/kachori-chaat/recipe.json",
+    "licenseJson": "/assets/food/chaat/kachori-chaat/license.json"
+  }
+}

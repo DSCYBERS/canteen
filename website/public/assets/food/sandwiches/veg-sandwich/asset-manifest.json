@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_09",
+  "dishName": "Veg Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 86,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/veg-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/veg-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/veg-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/veg-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/veg-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/veg-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/veg-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/veg-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/veg-sandwich/license.json"
+  }
+}

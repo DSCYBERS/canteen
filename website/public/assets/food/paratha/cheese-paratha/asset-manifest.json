@@ -1,0 +1,21 @@
+{
+  "dishId": "pr_02",
+  "dishName": "Cheese Paratha",
+  "category": "Paratha",
+  "priceInr": 110,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 94,
+  "assets": {
+    "heroWebp": "/assets/food/paratha/cheese-paratha/hero.webp",
+    "heroAvif": "/assets/food/paratha/cheese-paratha/hero.avif",
+    "mobileWebp": "/assets/food/paratha/cheese-paratha/mobile.webp",
+    "thumbnailWebp": "/assets/food/paratha/cheese-paratha/thumbnail.webp",
+    "fallbackWebp": "/assets/food/paratha/cheese-paratha/fallback.webp",
+    "transparentPng": "/assets/food/paratha/cheese-paratha/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/paratha/cheese-paratha/construction.json",
+    "recipeJson": "/assets/food/paratha/cheese-paratha/recipe.json",
+    "licenseJson": "/assets/food/paratha/cheese-paratha/license.json"
+  }
+}

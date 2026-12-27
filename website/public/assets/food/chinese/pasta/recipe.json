@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_05",
+  "dishName": "Pasta",
+  "category": "Chinese",
+  "priceInr": 90,
+  "description": "Comforting campus pasta tossed in savory herb tomato-cream sauce.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

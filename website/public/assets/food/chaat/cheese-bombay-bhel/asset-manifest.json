@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_08",
+  "dishName": "Cheese Bombay Bhel",
+  "category": "Chaat",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 82,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/cheese-bombay-bhel/hero.webp",
+    "heroAvif": "/assets/food/chaat/cheese-bombay-bhel/hero.avif",
+    "mobileWebp": "/assets/food/chaat/cheese-bombay-bhel/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/cheese-bombay-bhel/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/cheese-bombay-bhel/fallback.webp",
+    "transparentPng": "/assets/food/chaat/cheese-bombay-bhel/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/cheese-bombay-bhel/construction.json",
+    "recipeJson": "/assets/food/chaat/cheese-bombay-bhel/recipe.json",
+    "licenseJson": "/assets/food/chaat/cheese-bombay-bhel/license.json"
+  }
+}

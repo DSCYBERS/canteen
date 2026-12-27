@@ -1,0 +1,21 @@
+{
+  "dishId": "ch_05",
+  "dishName": "Chutney Puri",
+  "category": "Chaat",
+  "priceInr": 60,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 88,
+  "assets": {
+    "heroWebp": "/assets/food/chaat/chutney-puri/hero.webp",
+    "heroAvif": "/assets/food/chaat/chutney-puri/hero.avif",
+    "mobileWebp": "/assets/food/chaat/chutney-puri/mobile.webp",
+    "thumbnailWebp": "/assets/food/chaat/chutney-puri/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chaat/chutney-puri/fallback.webp",
+    "transparentPng": "/assets/food/chaat/chutney-puri/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chaat/chutney-puri/construction.json",
+    "recipeJson": "/assets/food/chaat/chutney-puri/recipe.json",
+    "licenseJson": "/assets/food/chaat/chutney-puri/license.json"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "cn_08",
+  "dishName": "Paneer Chilli Dry",
+  "category": "Chinese",
+  "priceInr": 150,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 77,
+  "assets": {
+    "heroWebp": "/assets/food/chinese/paneer-chilli-dry/hero.webp",
+    "heroAvif": "/assets/food/chinese/paneer-chilli-dry/hero.avif",
+    "mobileWebp": "/assets/food/chinese/paneer-chilli-dry/mobile.webp",
+    "thumbnailWebp": "/assets/food/chinese/paneer-chilli-dry/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chinese/paneer-chilli-dry/fallback.webp",
+    "transparentPng": "/assets/food/chinese/paneer-chilli-dry/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chinese/paneer-chilli-dry/construction.json",
+    "recipeJson": "/assets/food/chinese/paneer-chilli-dry/recipe.json",
+    "licenseJson": "/assets/food/chinese/paneer-chilli-dry/license.json"
+  }
+}

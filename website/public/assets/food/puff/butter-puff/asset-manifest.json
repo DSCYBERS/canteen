@@ -1,0 +1,21 @@
+{
+  "dishId": "pf_02",
+  "dishName": "Butter Puff",
+  "category": "Puff",
+  "priceInr": 30,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 94,
+  "assets": {
+    "heroWebp": "/assets/food/puff/butter-puff/hero.webp",
+    "heroAvif": "/assets/food/puff/butter-puff/hero.avif",
+    "mobileWebp": "/assets/food/puff/butter-puff/mobile.webp",
+    "thumbnailWebp": "/assets/food/puff/butter-puff/thumbnail.webp",
+    "fallbackWebp": "/assets/food/puff/butter-puff/fallback.webp",
+    "transparentPng": "/assets/food/puff/butter-puff/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/puff/butter-puff/construction.json",
+    "recipeJson": "/assets/food/puff/butter-puff/recipe.json",
+    "licenseJson": "/assets/food/puff/butter-puff/license.json"
+  }
+}

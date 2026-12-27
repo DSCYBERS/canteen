@@ -1,0 +1,21 @@
+{
+  "dishId": "cn_05",
+  "dishName": "Pasta",
+  "category": "Chinese",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 85,
+  "assets": {
+    "heroWebp": "/assets/food/chinese/pasta/hero.webp",
+    "heroAvif": "/assets/food/chinese/pasta/hero.avif",
+    "mobileWebp": "/assets/food/chinese/pasta/mobile.webp",
+    "thumbnailWebp": "/assets/food/chinese/pasta/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chinese/pasta/fallback.webp",
+    "transparentPng": "/assets/food/chinese/pasta/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chinese/pasta/construction.json",
+    "recipeJson": "/assets/food/chinese/pasta/recipe.json",
+    "licenseJson": "/assets/food/chinese/pasta/license.json"
+  }
+}

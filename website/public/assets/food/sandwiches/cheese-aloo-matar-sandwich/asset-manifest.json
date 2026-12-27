@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_13",
+  "dishName": "Cheese Aloo Matar Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 90,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 98,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/cheese-aloo-matar-sandwich/license.json"
+  }
+}

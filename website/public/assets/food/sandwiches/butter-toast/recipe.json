@@ -1,0 +1,16 @@
+{
+  "dishId": "sw_05",
+  "dishName": "Butter Toast",
+  "category": "Sandwiches",
+  "priceInr": 40,
+  "description": "Crisp golden toasted bread finished with generous melted butter.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Buttered Bread Base",
+    "Fresh Veggies / Masala Filling",
+    "Grilled / Toasted Top"
+  ]
+}

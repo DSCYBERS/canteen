@@ -1,0 +1,24 @@
+{
+  "dishId": "bv_02",
+  "dishName": "Coffee",
+  "category": "Beverages",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "liquid_pouring_and_steam",
+  "layers": [
+    {
+      "id": "cup",
+      "label": "Warm Cup & Base",
+      "offsetY": 0
+    },
+    {
+      "id": "pour",
+      "label": "Fresh Brew Pour",
+      "offsetY": -28
+    },
+    {
+      "id": "aroma",
+      "label": "Froth & Rising Steam",
+      "offsetY": -56
+    }
+  ]
+}

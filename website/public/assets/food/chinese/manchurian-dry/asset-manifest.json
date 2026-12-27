@@ -1,0 +1,21 @@
+{
+  "dishId": "cn_01",
+  "dishName": "Manchurian Dry",
+  "category": "Chinese",
+  "priceInr": 100,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 86,
+  "assets": {
+    "heroWebp": "/assets/food/chinese/manchurian-dry/hero.webp",
+    "heroAvif": "/assets/food/chinese/manchurian-dry/hero.avif",
+    "mobileWebp": "/assets/food/chinese/manchurian-dry/mobile.webp",
+    "thumbnailWebp": "/assets/food/chinese/manchurian-dry/thumbnail.webp",
+    "fallbackWebp": "/assets/food/chinese/manchurian-dry/fallback.webp",
+    "transparentPng": "/assets/food/chinese/manchurian-dry/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/chinese/manchurian-dry/construction.json",
+    "recipeJson": "/assets/food/chinese/manchurian-dry/recipe.json",
+    "licenseJson": "/assets/food/chinese/manchurian-dry/license.json"
+  }
+}

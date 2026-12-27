@@ -1,0 +1,21 @@
+{
+  "dishId": "sw_16",
+  "dishName": "3-in-1 Grill Sandwich",
+  "category": "Sandwiches",
+  "priceInr": 130,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/sandwiches/3-in-1-grill-sandwich/hero.webp",
+    "heroAvif": "/assets/food/sandwiches/3-in-1-grill-sandwich/hero.avif",
+    "mobileWebp": "/assets/food/sandwiches/3-in-1-grill-sandwich/mobile.webp",
+    "thumbnailWebp": "/assets/food/sandwiches/3-in-1-grill-sandwich/thumbnail.webp",
+    "fallbackWebp": "/assets/food/sandwiches/3-in-1-grill-sandwich/fallback.webp",
+    "transparentPng": "/assets/food/sandwiches/3-in-1-grill-sandwich/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/sandwiches/3-in-1-grill-sandwich/construction.json",
+    "recipeJson": "/assets/food/sandwiches/3-in-1-grill-sandwich/recipe.json",
+    "licenseJson": "/assets/food/sandwiches/3-in-1-grill-sandwich/license.json"
+  }
+}

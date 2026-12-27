@@ -1,0 +1,16 @@
+{
+  "dishId": "mg_01",
+  "dishName": "Plain Maggi",
+  "category": "Maggi",
+  "priceInr": 50,
+  "description": "Piping hot classic masala noodles cooked fresh to break-time perfection.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Steaming Masala Noodles",
+    "Signature Spice & Toppings",
+    "Bowl Presentation"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_06",
+  "dishName": "Basket Chaat",
+  "category": "Chaat",
+  "priceInr": 60,
+  "description": "Edible crisp potato basket overflowing with sprouts, curd, chutneys & sev.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dishId": "vd_03",
+  "dishName": "Samosa Pav",
+  "category": "Vadapav & Dabeli",
+  "priceInr": 40,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 91,
+  "assets": {
+    "heroWebp": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/hero.webp",
+    "heroAvif": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/hero.avif",
+    "mobileWebp": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/mobile.webp",
+    "thumbnailWebp": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/thumbnail.webp",
+    "fallbackWebp": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/fallback.webp",
+    "transparentPng": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/construction.json",
+    "recipeJson": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/recipe.json",
+    "licenseJson": "/assets/food/vadapav-dabeli-samosa-pav/samosa-pav/license.json"
+  }
+}

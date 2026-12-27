@@ -1,0 +1,21 @@
+{
+  "dishId": "pf_01",
+  "dishName": "Regular Puff",
+  "category": "Puff",
+  "priceInr": 25,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 77,
+  "assets": {
+    "heroWebp": "/assets/food/puff/regular-puff/hero.webp",
+    "heroAvif": "/assets/food/puff/regular-puff/hero.avif",
+    "mobileWebp": "/assets/food/puff/regular-puff/mobile.webp",
+    "thumbnailWebp": "/assets/food/puff/regular-puff/thumbnail.webp",
+    "fallbackWebp": "/assets/food/puff/regular-puff/fallback.webp",
+    "transparentPng": "/assets/food/puff/regular-puff/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/puff/regular-puff/construction.json",
+    "recipeJson": "/assets/food/puff/regular-puff/recipe.json",
+    "licenseJson": "/assets/food/puff/regular-puff/license.json"
+  }
+}

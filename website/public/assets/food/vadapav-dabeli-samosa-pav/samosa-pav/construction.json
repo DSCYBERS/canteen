@@ -1,0 +1,29 @@
+{
+  "dishId": "vd_03",
+  "dishName": "Samosa Pav",
+  "category": "Vadapav & Dabeli",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "bun_filling_chutney_assembly",
+  "layers": [
+    {
+      "id": "pav_base",
+      "label": "Soft Ladi Pav Base",
+      "offsetY": 26
+    },
+    {
+      "id": "chutney",
+      "label": "Garlic & Mint Chutneys",
+      "offsetY": 8
+    },
+    {
+      "id": "patty",
+      "label": "Hot Vada / Masala Filling",
+      "offsetY": -10
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "offsetY": -30
+    }
+  ]
+}

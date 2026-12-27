@@ -1,0 +1,24 @@
+{
+  "dishId": "mg_02",
+  "dishName": "Butter Maggi",
+  "category": "Maggi",
+  "renderingMode": "MODE_B_2_5D",
+  "animationType": "noodles_veggies_seasoning",
+  "layers": [
+    {
+      "id": "noodles",
+      "label": "Steaming Masala Noodles",
+      "offsetY": 18
+    },
+    {
+      "id": "masala",
+      "label": "Signature Spice & Toppings",
+      "offsetY": -14
+    },
+    {
+      "id": "finish",
+      "label": "Bowl Presentation",
+      "offsetY": -36
+    }
+  ]
+}

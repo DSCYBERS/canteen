@@ -1,0 +1,15 @@
+{
+  "dishId": "cn_06",
+  "dishName": "Manchurian Fried Rice",
+  "category": "Chinese",
+  "priceInr": 130,
+  "description": "Power combo plate of wok fried rice tossed with crispy manchurian.",
+  "jainAvailable": false,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Wok-Tossed Base",
+    "Ginger-Garlic Soy Glaze"
+  ]
+}

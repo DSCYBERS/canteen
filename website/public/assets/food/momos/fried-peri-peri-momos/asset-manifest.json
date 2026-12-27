@@ -1,0 +1,21 @@
+{
+  "dishId": "mm_02",
+  "dishName": "Fried Peri Peri Momos",
+  "category": "Momos",
+  "priceInr": 100,
+  "renderingMode": "MODE_B_2_5D",
+  "threeDModelAvailable": false,
+  "qualityScore": 94,
+  "assets": {
+    "heroWebp": "/assets/food/momos/fried-peri-peri-momos/hero.webp",
+    "heroAvif": "/assets/food/momos/fried-peri-peri-momos/hero.avif",
+    "mobileWebp": "/assets/food/momos/fried-peri-peri-momos/mobile.webp",
+    "thumbnailWebp": "/assets/food/momos/fried-peri-peri-momos/thumbnail.webp",
+    "fallbackWebp": "/assets/food/momos/fried-peri-peri-momos/fallback.webp",
+    "transparentPng": "/assets/food/momos/fried-peri-peri-momos/transparent.png",
+    "modelGlb": null,
+    "constructionJson": "/assets/food/momos/fried-peri-peri-momos/construction.json",
+    "recipeJson": "/assets/food/momos/fried-peri-peri-momos/recipe.json",
+    "licenseJson": "/assets/food/momos/fried-peri-peri-momos/license.json"
+  }
+}

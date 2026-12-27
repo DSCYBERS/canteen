@@ -1,0 +1,16 @@
+{
+  "dishId": "mg_05",
+  "dishName": "Cheese Maggi",
+  "category": "Maggi",
+  "priceInr": 70,
+  "description": "Hot creamy Maggi noodles blanketed with generous grated cheese.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Steaming Masala Noodles",
+    "Signature Spice & Toppings",
+    "Bowl Presentation"
+  ]
+}

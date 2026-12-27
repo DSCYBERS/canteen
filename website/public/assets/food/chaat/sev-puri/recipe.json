@@ -1,0 +1,16 @@
+{
+  "dishId": "ch_04",
+  "dishName": "Sev Puri",
+  "category": "Chaat",
+  "priceInr": 60,
+  "description": "Flat puris topped with seasoned potato, chutneys & generous nylon sev.",
+  "jainAvailable": true,
+  "recipeVerificationStatus": "PENDING_CHEF_VERIFICATION",
+  "allergens": "PENDING_CHEF_VERIFICATION",
+  "nutrition": "PENDING_CHEF_VERIFICATION",
+  "verifiedIngredients": [
+    "Crisp Puri / Bhel Base",
+    "Curd, Tamarind & Mint Chutneys",
+    "Crunchy Sev & Garnish"
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "generatedAt": "2026-12-25T20:26:12.958372+00:00",
+  "records": [
+    {
+      "dishId": "bg_01",
+      "dishName": "Aloo Tikki Burger",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=40948527",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Aloo_Tikki_Burger.jpg",
+      "creator": "Vikramdewangan22889",
+      "license": "BY-SA",
+      "licenseVersion": "4.0",
+      "attribution": "\"Aloo Tikki Burger\" by Vikramdewangan22889 (BY-SA)"
+    },
+    {
+      "dishId": "vd_01",
+      "dishName": "Vadapav",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vada_pav_with_garlic.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Vada_pav_with_garlic.jpg",
+      "creator": "Shreya13jain",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Vada pav with garlic.jpg\" by Shreya13jain (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "vd_02",
+      "dishName": "Dabeli",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kutchi_Dabeli.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kutchi_Dabeli.jpg",
+      "creator": "Sushant savla",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Kutchi Dabeli.jpg\" by Sushant savla (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "vd_03",
+      "dishName": "Samosa Pav",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samosa_Pav.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Samosa_Pav.jpg",
+      "creator": "Mrudit161187",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Samosa Pav.jpg\" by Mrudit161187 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_01",
+      "dishName": "Bombay Bhel",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BHEL_PURI_HOMEMADE_KOTA_032.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/BHEL_PURI_HOMEMADE_KOTA_032.jpg",
+      "creator": "Manoj2095",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"BHEL PURI HOMEMADE KOTA 032.jpg\" by Manoj2095 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_03",
+      "dishName": "Dahi Puri",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahi_puri_1.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Dahi_puri_1.jpg",
+      "creator": "Harmeet",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Dahi puri 1.jpg\" by Harmeet (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_04",
+      "dishName": "Sev Puri",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sev_Batata_Puri_Mumbai.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sev_Batata_Puri_Mumbai.jpg",
+      "creator": "Mrudit161187",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Sev Batata Puri Mumbai.jpg\" by Mrudit161187 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_05",
+      "dishName": "Chutney Puri",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panipuri_and_Chutney.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Panipuri_and_Chutney.jpg",
+      "creator": "Shaifali Sood",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Panipuri and Chutney.jpg\" by Shaifali Sood (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_06",
+      "dishName": "Basket Chaat",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basket_Chaat.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Basket_Chaat.jpg",
+      "creator": "AnshXAmolik",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Basket Chaat.jpg\" by AnshXAmolik (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_08",
+      "dishName": "Cheese Bombay Bhel",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BHEL_PURI_HOMEMADE_KOTA_032.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/BHEL_PURI_HOMEMADE_KOTA_032.jpg",
+      "creator": "Manoj2095",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"BHEL PURI HOMEMADE KOTA 032.jpg\" by Manoj2095 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ch_10",
+      "dishName": "Samosa Chaat",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samosa_chaat_garnished_with_sev,_onions,_and_peanuts_on_plate.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Samosa_chaat_garnished_with_sev%2C_onions%2C_and_peanuts_on_plate.jpg",
+      "creator": "Gkm563",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Samosa chaat garnished with sev, onions, and peanuts on plate.jpg\" by Gkm563 (CC0)"
+    },
+    {
+      "dishId": "ch_11",
+      "dishName": "Kachori Chaat",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raj_kachori_with_sev.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Raj_kachori_with_sev.JPG",
+      "creator": "Dheerajk88",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Raj kachori with sev.JPG\" by Dheerajk88 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "cn_01",
+      "dishName": "Manchurian Dry",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg-dry-manchurian,_cuttack_-_odisha.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Veg-dry-manchurian%2C_cuttack_-_odisha.jpg",
+      "creator": "Saumendra",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg-dry-manchurian, cuttack - odisha.jpg\" by Saumendra (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "cn_02",
+      "dishName": "Manchurian Gravy",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indo-Chinese_buffet_plate_with_pink_sauce_pasta,_vegetable_manchurian_gravy,_roasted_papad,_and_sprout_salad_in_India.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Indo-Chinese_buffet_plate_with_pink_sauce_pasta%2C_vegetable_manchurian_gravy%2C_roasted_papad%2C_and_sprout_salad_in_India.jpg",
+      "creator": "Dev Jadiya",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Indo-Chinese buffet plate with pink sauce pasta, vegetable manchurian gravy, roasted papad, and sprout salad in India.jpg\" by Dev Jadiya (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "cn_03",
+      "dishName": "Fried Rice",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_rice_in_home.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Fried_rice_in_home.jpg",
+      "creator": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Fried rice in home.jpg\" by Peachyeung316 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "cn_04",
+      "dishName": "Veg Hakka Noodles",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_vegetable_stir_fry_noodles.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Chinese_vegetable_stir_fry_noodles.jpg",
+      "creator": "tednmiki",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "",
+      "attribution": "\"Chinese vegetable stir fry noodles.jpg\" by tednmiki (CC BY-SA 3.0)"
+    },
+    {
+      "dishId": "cn_05",
+      "dishName": "Pasta",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg_Pasta_In_Red_Sauce.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Veg_Pasta_In_Red_Sauce.jpg",
+      "creator": "Sumit Surai",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg Pasta In Red Sauce.jpg\" by Sumit Surai (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "cn_06",
+      "dishName": "Manchurian Fried Rice",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_Veg_Manchurian_and_fried_rice.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Homemade_Veg_Manchurian_and_fried_rice.jpg",
+      "creator": "Nehabca24",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Homemade Veg Manchurian and fried rice.jpg\" by Nehabca24 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "cn_08",
+      "dishName": "Paneer Chilli Dry",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DRY_KALA_CHANA_MASALA.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/DRY_KALA_CHANA_MASALA.jpg",
+      "creator": "Nikitamusaddi",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"DRY KALA CHANA MASALA.jpg\" by Nikitamusaddi (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "bg_03",
+      "dishName": "Cheese Aloo Tikki Burger",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fat_%22L%22_Double_Cheese_Burger.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fat_%22L%22_Double_Cheese_Burger.jpg",
+      "creator": "JIP",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Fat \"L\" Double Cheese Burger.jpg\" by JIP (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "bs_01",
+      "dishName": "Samosa",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samosa_with_Chutney.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Samosa_with_Chutney.jpg",
+      "creator": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Samosa with Chutney.jpg\" by Gaurav Dhwaj Khadka (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pl_01",
+      "dishName": "Veg Pulav",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg",
+      "creator": "Jagisnowjughead",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"VEGETABLE PULAO ~ An Indian cuisine made from fried rice mixed with fried vegetables.jpg\" by Jagisnowjughead (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pr_02",
+      "dishName": "Cheese Paratha",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Paratha.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Cheese_Paratha.JPG",
+      "creator": "Bhavika Nanda",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Cheese Paratha.JPG\" by Bhavika Nanda (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pr_03",
+      "dishName": "Paneer Paratha",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paneer_Paratha.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paneer_Paratha.jpg",
+      "creator": "Akshay Sanjay Agrawal",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Paneer Paratha.jpg\" by Akshay Sanjay Agrawal (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pr_04",
+      "dishName": "Cheese Aloo Paratha",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheesee_aloo_paratha.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cheesee_aloo_paratha.jpg",
+      "creator": "Bllakhani",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Cheesee aloo paratha.jpg\" by Bllakhani (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pr_05",
+      "dishName": "Cheese Paneer Paratha",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paneer_Paratha.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paneer_Paratha.jpg",
+      "creator": "Akshay Sanjay Agrawal",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Paneer Paratha.jpg\" by Akshay Sanjay Agrawal (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "bv_01",
+      "dishName": "Tea",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Bengali_milk_tea_with_cream_biscuits.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Indian_Bengali_milk_tea_with_cream_biscuits.jpg",
+      "creator": "Billjones94",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Indian Bengali milk tea with cream biscuits.jpg\" by Billjones94 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "bv_02",
+      "dishName": "Coffee",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_coffee_cup_(Unsplash).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Black_coffee_cup_%28Unsplash%29.jpg",
+      "creator": "Ross Parmly rparmly",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Black coffee cup (Unsplash).jpg\" by Ross Parmly rparmly (CC0)"
+    },
+    {
+      "dishId": "mb_01",
+      "dishName": "Butter Maska Bun",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_with_butter_in_Nostalgia.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bun_with_butter_in_Nostalgia.jpg",
+      "creator": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Bun with butter in Nostalgia.jpg\" by Peachyeung316 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "mb_03",
+      "dishName": "Chocolate Maska Bun",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_Babka_Bun_-_GAIL%27s_2025-12-02.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Chocolate_Babka_Bun_-_GAIL%27s_2025-12-02.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Chocolate Babka Bun - GAIL's 2025-12-02.jpg\" by Andy Li (CC0)"
+    },
+    {
+      "dishId": "mg_01",
+      "dishName": "Plain Maggi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pizza_special_Maggi_noodles_(2025).jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pizza_special_Maggi_noodles_%282025%29.jpg",
+      "creator": "Gpkp",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Pizza special Maggi noodles (2025).jpg\" by Gpkp (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "mg_02",
+      "dishName": "Butter Maggi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg_maggi_with_masala_chai.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Veg_maggi_with_masala_chai.jpg",
+      "creator": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg maggi with masala chai.jpg\" by Gannu03 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "mg_03",
+      "dishName": "Veg Maggi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg_maggi_with_masala_chai.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Veg_maggi_with_masala_chai.jpg",
+      "creator": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg maggi with masala chai.jpg\" by Gannu03 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "mg_04",
+      "dishName": "Double Masala Maggi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg_maggi_with_masala_chai.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Veg_maggi_with_masala_chai.jpg",
+      "creator": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg maggi with masala chai.jpg\" by Gannu03 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "mg_05",
+      "dishName": "Cheese Maggi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:9733Cuisine_of_the_Philippines_01.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/9733Cuisine_of_the_Philippines_01.jpg",
+      "creator": "Judgefloro",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"9733Cuisine of the Philippines 01.jpg\" by Judgefloro (CC0)"
+    },
+    {
+      "dishId": "mg_06",
+      "dishName": "Veg Cheese Maggi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Multi-flavor_vegetable_instant_noodles.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Multi-flavor_vegetable_instant_noodles.jpg",
+      "creator": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Multi-flavor vegetable instant noodles.jpg\" by Fumikas Sagisavas (CC0)"
+    },
+    {
+      "dishId": "pf_01",
+      "dishName": "Regular Puff",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chai_and_Veg_Puff.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chai_and_Veg_Puff.jpg",
+      "creator": "Rijushna Gogoi",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Chai and Veg Puff.jpg\" by Rijushna Gogoi (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pf_02",
+      "dishName": "Butter Puff",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Making_puff_pastry_(butter)_0.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Making_puff_pastry_%28butter%29_0.jpg",
+      "creator": "Roozitaa",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "",
+      "attribution": "\"Making puff pastry (butter) 0.jpg\" by Roozitaa (CC BY-SA 3.0)"
+    },
+    {
+      "dishId": "pf_03",
+      "dishName": "Masala Sev Puff",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_tikka_masala,_lime_pickle,_and_hot_sauce_on_puff_paratha_-_Massachusetts.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Vegetable_tikka_masala%2C_lime_pickle%2C_and_hot_sauce_on_puff_paratha_-_Massachusetts.jpg",
+      "creator": "Daderot",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Vegetable tikka masala, lime pickle, and hot sauce on puff paratha - Massachusetts.jpg\" by Daderot (CC0)"
+    },
+    {
+      "dishId": "pf_05",
+      "dishName": "Mayo Puff",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chai_and_Veg_Puff.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chai_and_Veg_Puff.jpg",
+      "creator": "Rijushna Gogoi",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Chai and Veg Puff.jpg\" by Rijushna Gogoi (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "pf_06",
+      "dishName": "Cheese Mayo Puff",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2018-12-22_Stilton_cheese_puff_pockets,_Trimingham_(2).JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/-2018-12-22_Stilton_cheese_puff_pockets%2C_Trimingham_%282%29.JPG",
+      "creator": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"-2018-12-22 Stilton cheese puff pockets, Trimingham (2).JPG\" by Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ff_01",
+      "dishName": "French Fries",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentine_Sweet_Potato_Chips_with_Sugar_and_Salt.png",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Argentine_Sweet_Potato_Chips_with_Sugar_and_Salt.png",
+      "creator": "Horacio Cambeiro",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "",
+      "attribution": "\"Argentine Sweet Potato Chips with Sugar and Salt.png\" by Horacio Cambeiro (CC BY-SA 3.0)"
+    },
+    {
+      "dishId": "ff_03",
+      "dishName": "Cheese French Fries",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries_2.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries_2.jpg",
+      "creator": "Ser Amantio di Nicolao",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Brisket and grilled cheese sandwich with a side of French fries 2.jpg\" by Ser Amantio di Nicolao (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "ff_04",
+      "dishName": "Cheese Peri Peri Fries",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LoadedCheeseFries_C2Cafe_Mumbai.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/LoadedCheeseFries_C2Cafe_Mumbai.jpg",
+      "creator": "Shah Naisargi",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"LoadedCheeseFries C2Cafe Mumbai.jpg\" by Shah Naisargi (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "mm_02",
+      "dishName": "Fried Peri Peri Momos",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crisp_fried_momos_topped_with_mayonnaise_and_red_chili_chutney_on_foil_plate.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Crisp_fried_momos_topped_with_mayonnaise_and_red_chili_chutney_on_foil_plate.jpg",
+      "creator": "Gkm563",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Crisp fried momos topped with mayonnaise and red chili chutney on foil plate.jpg\" by Gkm563 (CC0)"
+    },
+    {
+      "dishId": "sw_01",
+      "dishName": "Bread Butter",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toasted_oatmeal_bread_with_butter_and_apple_butter_-_Massachusetts.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Toasted_oatmeal_bread_with_butter_and_apple_butter_-_Massachusetts.jpg",
+      "creator": "Daderot",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Toasted oatmeal bread with butter and apple butter - Massachusetts.jpg\" by Daderot (CC0)"
+    },
+    {
+      "dishId": "sw_02",
+      "dishName": "Jam Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_peanut_butter_and_blackberry_jam_sandwich_on_homemade_toast_-_Massachusetts.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Hot_peanut_butter_and_blackberry_jam_sandwich_on_homemade_toast_-_Massachusetts.jpg",
+      "creator": "Daderot",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Hot peanut butter and blackberry jam sandwich on homemade toast - Massachusetts.jpg\" by Daderot (CC0)"
+    },
+    {
+      "dishId": "sw_03",
+      "dishName": "Chutney Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombay_Sandwich.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bombay_Sandwich.jpg",
+      "creator": "Princejain17",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Bombay Sandwich.jpg\" by Princejain17 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_05",
+      "dishName": "Butter Toast",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_french_Toast_-_Aberdeen_Seafood,_Brighton_2026-07-19.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Hong_Kong_french_Toast_-_Aberdeen_Seafood%2C_Brighton_2026-07-19.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Hong Kong french Toast - Aberdeen Seafood, Brighton 2026-07-19.jpg\" by Andy Li (CC0)"
+    },
+    {
+      "dishId": "sw_06",
+      "dishName": "Jam Toast",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_French_Toast_with_Fruit_jam_and_butter.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/A_French_Toast_with_Fruit_jam_and_butter.jpg",
+      "creator": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"A French Toast with Fruit jam and butter.jpg\" by Peachyeung316 (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_08",
+      "dishName": "Aloo Matar Grill Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries.jpg",
+      "creator": "Ser Amantio di Nicolao",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Brisket and grilled cheese sandwich with a side of French fries.jpg\" by Ser Amantio di Nicolao (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_09",
+      "dishName": "Veg Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg_Club_Sandwich,_The_Verandah_Restaurant,_Goa_-IMG_20191202_124624.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Veg_Club_Sandwich%2C_The_Verandah_Restaurant%2C_Goa_-IMG_20191202_124624.jpg",
+      "creator": "Lazybuck",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg Club Sandwich, The Verandah Restaurant, Goa -IMG 20191202 124624.jpg\" by Lazybuck (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_10",
+      "dishName": "Aloo Matar Veg Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_vegetable_cheese_club_sandwich_drizzled_with_mayonnaise,_served_with_potato_chips,_green_chutney,_and_ketchup_in_Vidisha,_India_01.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Grilled_vegetable_cheese_club_sandwich_drizzled_with_mayonnaise%2C_served_with_potato_chips%2C_green_chutney%2C_and_ketchup_in_Vidisha%2C_India_01.jpg",
+      "creator": "Dev Jadiya",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Grilled vegetable cheese club sandwich drizzled with mayonnaise, served with potato chips, green chutney, and ketchup in Vidisha, India 01.jpg\" by Dev Jadiya (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_11",
+      "dishName": "Cheese Grill Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_Cheese_Sandwich_on_White_Bread.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Grilled_Cheese_Sandwich_on_White_Bread.jpg",
+      "creator": "Gogerr",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Grilled Cheese Sandwich on White Bread.jpg\" by Gogerr (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_12",
+      "dishName": "Club Grill Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veg_Club_Sandwich,_The_Verandah_Restaurant,_Goa_-IMG_20191202_124624.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Veg_Club_Sandwich%2C_The_Verandah_Restaurant%2C_Goa_-IMG_20191202_124624.jpg",
+      "creator": "Lazybuck",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Veg Club Sandwich, The Verandah Restaurant, Goa -IMG 20191202 124624.jpg\" by Lazybuck (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_13",
+      "dishName": "Cheese Aloo Matar Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries.jpg",
+      "creator": "Ser Amantio di Nicolao",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Brisket and grilled cheese sandwich with a side of French fries.jpg\" by Ser Amantio di Nicolao (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_14",
+      "dishName": "Cheese Veg Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_grill_sandwich-Ahmedabad-Gujarat-0005.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Vegetable_grill_sandwich-Ahmedabad-Gujarat-0005.jpg",
+      "creator": "Jemin Ramoliya",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Vegetable grill sandwich-Ahmedabad-Gujarat-0005.jpg\" by Jemin Ramoliya (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_15",
+      "dishName": "Cheese Chilli Toast Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheese_%26_Tomato_Chilli_Toastie_-_Vios_2026-11-25.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cheese_%26_Tomato_Chilli_Toastie_-_Vios_2026-11-25.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "licenseVersion": "",
+      "attribution": "\"Cheese & Tomato Chilli Toastie - Vios 2026-11-25.jpg\" by Andy Li (CC0)"
+    },
+    {
+      "dishId": "sw_16",
+      "dishName": "3-in-1 Grill Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Brisket_and_grilled_cheese_sandwich_with_a_side_of_French_fries.jpg",
+      "creator": "Ser Amantio di Nicolao",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"Brisket and grilled cheese sandwich with a side of French fries.jpg\" by Ser Amantio di Nicolao (CC BY-SA 4.0)"
+    },
+    {
+      "dishId": "sw_17",
+      "dishName": "Cheese Club Grill Sandwich",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DFC_0193_Toasted_club_sandwich_wedges_with_melted_cheese_tomato_and_fries_served_with_a_creamy_side_salad_on_a_wooden_platter.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/DFC_0193_Toasted_club_sandwich_wedges_with_melted_cheese_tomato_and_fries_served_with_a_creamy_side_salad_on_a_wooden_platter.jpg",
+      "creator": "PattayaPatrol",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "",
+      "attribution": "\"DFC 0193 Toasted club sandwich wedges with melted cheese tomato and fries served with a creamy side salad on a wooden platter.jpg\" by PattayaPatrol (CC BY-SA 4.0)"
+    }
+  ]
+}
