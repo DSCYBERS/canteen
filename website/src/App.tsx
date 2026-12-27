@@ -115,32 +115,32 @@ export function App() {
     switch (tab) {
       case 'menu':
         return {
-          title: 'smartcanteen. — Fresh Food. Smarter Service. | Swaminarayan University',
+          title: 'Canteen — Fresh Food. Smarter Service.',
           description: 'Browse 77 campus dishes across 14 categories, customize in real time, select your break slot, and skip the queue with UPI pre-ordering.',
           noIndex: false,
         };
       case 'dish':
         return {
-          title: activeDish ? `${activeDish.name} — smartcanteen.` : 'Dish Details — smartcanteen.',
+          title: activeDish ? `${activeDish.name} — Canteen` : 'Dish Details — Canteen',
           description: activeDish?.description ?? 'Customize dish variants and reserve your pickup slot.',
           noIndex: false,
         };
       case 'chat':
         return {
-          title: 'Order via Chat — smartcanteen.',
+          title: 'Order via Chat — Canteen',
           description: 'Describe what you want in natural language and build your campus canteen cart effortlessly.',
           noIndex: false,
         };
       case 'cart':
-        return { title: 'Checkout — smartcanteen.', description: 'Review your items and choose an open pickup slot.', noIndex: true };
+        return { title: 'Checkout — Canteen', description: 'Review your items and choose an open pickup slot.', noIndex: true };
       case 'payment':
-        return { title: 'UPI Payment — smartcanteen.', description: 'Complete prepaid UPI payment for your Smart Canteen order.', noIndex: true };
+        return { title: 'UPI Payment — Canteen', description: 'Complete prepaid UPI payment for your canteen order.', noIndex: true };
       case 'track':
-        return { title: 'Live Order Tracking — smartcanteen.', description: 'Track your campus canteen token status privately.', noIndex: true };
+        return { title: 'Live Order Tracking — Canteen', description: 'Track your canteen order privately.', noIndex: true };
       case 'erp':
-        return { title: 'ERP / Staff Workspace — smartcanteen.', description: 'Internal operations workspace.', noIndex: true };
+        return { title: 'ERP / Staff Workspace — Canteen', description: 'Internal operations workspace.', noIndex: true };
       default:
-        return { title: 'Page Not Found — smartcanteen.', description: 'Return to the Smart Canteen menu.', noIndex: true };
+        return { title: 'Page Not Found — Canteen', description: 'Return to the canteen menu.', noIndex: true };
     }
   }, [tab, activeDish]);
 
@@ -166,10 +166,10 @@ export function App() {
               className="text-left focus-visible:outline-none"
             >
               <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-brandGreen">
-                Swaminarayan University
+                Campus Canteen
               </p>
               <p className="font-heading text-xl font-extrabold tracking-tight text-forest sm:text-2xl">
-                smartcanteen<span className="text-orange">.</span>
+                Canteen<span className="text-orange">.</span>
               </p>
             </button>
 
@@ -342,7 +342,7 @@ export function App() {
               </button>
             </div>
             <p className="mt-2 font-medium text-forest/70">
-              smartcanteen. · Fresh food. Smarter service. · Swaminarayan University
+              Canteen · Fresh food. Smarter service.
             </p>
             <p className="mt-0.5 text-[10px] text-ink/50">
               Guest Checkout · Prepaid UPI Only · Approved &amp; Verified Menu Prices

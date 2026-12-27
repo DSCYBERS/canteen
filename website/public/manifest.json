@@ -1,6 +1,6 @@
 {
-  "name": "smartcanteen. — Swaminarayan University",
-  "short_name": "smartcanteen.",
+  "name": "Canteen",
+  "short_name": "Canteen",
   "description": "Fresh food. Smarter service. Campus QR pre-ordering with live kitchen tracking.",
   "start_url": "/",
   "display": "standalone",

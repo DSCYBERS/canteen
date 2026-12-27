@@ -138,7 +138,7 @@ fun AdminLoginScreen(
                         color = SageAccent,
                     )
                     Text(
-                        text = "Swaminarayan University × DSCYBER · Owner & Kitchen Operations",
+                        text = "Owner & Kitchen Operations",
                         style = MaterialTheme.typography.bodySmall,
                         color = Color.White.copy(alpha = 0.78f),
                     )
